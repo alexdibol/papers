@@ -4,6 +4,52 @@ This page aggregates companion papers by **Alejandro Reynoso**. All works are **
 
 ---
 
+## Latest Release — Inside the Mind of Dostoevsky
+
+**AI, Knowledge, Literature, and the Limits of Computational Reconstruction**
+
+Author: Alejandro Reynoso  
+Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-ai_knowledge_literature-v01
+
+### Abstract
+
+What can artificial intelligence discover in great literature—and what will remain beyond its reach?
+
+This paper uses Dostoevsky's literary universe to examine a fundamental question about artificial intelligence: if an AI system studies the characters, relationships, moral conflicts, and recurring ideas in a writer's earlier novels, can it account for the creation of a genuinely new character such as Alyosha Karamazov?
+
+The experiment constructs an active, question-driven literary knowledge graph from 31 substantial characters in five works published before *The Brothers Karamazov*. Alyosha is deliberately withheld as the target. The resulting framework explores themes including freedom, guilt, suffering, faith, isolation, love, sacrifice, agency, transformation, and redemption.
+
+The project demonstrates how AI and structured knowledge can expose patterns that are difficult for any individual reader to hold simultaneously in memory. At the same time, it asks whether similarity, prediction, and recombination are sufficient to explain literary creativity. The central argument is that information is not wisdom, a profile is not a person, and the recovery of prior patterns is not necessarily the reconstruction of human imagination.
+
+The paper is written as an invitation to readers in literature, philosophy, theology, history, cultural studies, psychology, education, law, public policy, and the arts. No programming background is required.
+
+### Download
+
+PDF: https://github.com/alexdibol/papers/releases/download/papers-ai_knowledge_literature-v01/INSIDE.THE.MIND.OF.DOSTOEVSKY.pdf
+
+### Complete Research Resources
+
+The paper's notebook, structured datasets, graph diagnostics, path audits, model outputs, methodological notes, and supporting materials are available in the companion research repository:
+
+**Repository:** https://github.com/alexdibol/ai_knowledge_research
+
+### How to Cite
+
+APA  
+Reynoso, A. (2026). *Inside the Mind of Dostoevsky: AI, Knowledge, Literature, and the Limits of Computational Reconstruction* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-ai_knowledge_literature-v01
+
+BibTeX  
+@article{reynoso_inside_mind_dostoevsky_2026_v01,  
+  author    = {Alejandro Reynoso},  
+  title     = {Inside the Mind of Dostoevsky: AI, Knowledge, Literature, and the Limits of Computational Reconstruction},  
+  year      = {2026},  
+  version   = {v01},  
+  publisher = {GitHub},  
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-ai_knowledge_literature-v01}  
+}
+
+---
+
 ## 1) A Practical Guide to Implementing Reasoning Systems in Financial Institutions
 
 Author: Alejandro Reynoso  
@@ -2818,7 +2864,6 @@ Reynoso, A. (2025). *Selected Papers — AI and Quantum-Inspired Finance* (Versi
       howpublished = {\url{https://github.com/alexdibol/papers}},
       note         = {Version v01}
     }
-
 
 
 
