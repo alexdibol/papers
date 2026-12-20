@@ -4,38 +4,51 @@ This page aggregates companion papers by **Alejandro Reynoso**. All works are **
 
 ---
 
+Each entry links to its versioned GitHub release and PDF. One PDF is available under two release tags and is listed once.
+
+### Latest releases · 20 December 2026
+
+- [What Humanity Wants from AI](https://github.com/alexdibol/papers/releases/tag/papers-what_humanity_wants_from_ai-v01)
+- [The Peso Problem Revisited](https://github.com/alexdibol/papers/releases/tag/papers-the_peso_problem_revisited-v01)
+- [From Super Peso to Grown-Up Peso](https://github.com/alexdibol/papers/releases/tag/papers-from_super_peso_to_grown_up_peso-v01)
+- [Agentic Defense Against Agentic-Driven Cyberattacks](https://github.com/alexdibol/papers/releases/tag/papers-agentic_defense_cyberatacks-v01)
+
+---
+
 ## 1) A Practical Guide to Implementing Reasoning Systems in Financial Institutions
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/paper-practical_guide_reasoning_institutions-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/paper-practical_guide_reasoning_institutions-v01)
 
 ### Abstract
 This paper is a fully researched set of best practices for deploying advanced reasoning models—from chain-of-thought orchestration to agentic pipelines—inside real-world financial institutions. It covers architecture choices, governance and controls, risk & compliance alignment, data integration, evaluation/monitoring, and productionization under regulatory and operational constraints. Emphasis is on institution-grade reliability, auditability, and reproducibility, with patterns and checklists teams can use to move from pilots to scalable impact.
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/paper-practical_guide_reasoning_institutions-v01/A.PRACTICAL.GUIDE.TO.IMPLEMENTING.REASONING.SYSTEMS.IN.FINANCIAL.INSTITUTIONS.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/paper-practical_guide_reasoning_institutions-v01/A.PRACTICAL.GUIDE.TO.IMPLEMENTING.REASONING.SYSTEMS.IN.FINANCIAL.INSTITUTIONS.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *A Practical Guide to Implementing Reasoning Systems in Financial Institutions* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/paper-practical_guide_reasoning_institutions-v01
 
-BibTeX  
-@article{reynoso_practical_reasoning_institutions_2025_v01,  
-  author = {Alejandro Reynoso},  
-  title = {A Practical Guide to Implementing Reasoning Systems in Financial Institutions},  
-  year = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url = {https://github.com/alexdibol/papers/releases/tag/paper-practical_guide_reasoning_institutions-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_practical_reasoning_institutions_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {A Practical Guide to Implementing Reasoning Systems in Financial Institutions},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/paper-practical_guide_reasoning_institutions-v01}
+}
+```
 
 ---
 
 ## 2) Advanced Sequential Reasoning
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-advanced_sequential_reasoning-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-advanced_sequential_reasoning-v01)
 
 ### Abstract
 Financial decisions rarely unfold as a single, linear calculation. Prices co-move across horizons; credit signals deepen or recede as new information arrives; regimes flip the meaning of familiar indicators; and live data streams force analysts to adapt on the fly. This paper presents a practitioner-first framework organized into four composable patterns:
@@ -48,110 +61,122 @@ Financial decisions rarely unfold as a single, linear calculation. Prices co-mov
 Each pattern includes rationale, step-by-step implementation guidance, performance & governance metrics, common failure modes, and change-management tips. Terminal-style ASCII schemes make logic portable to runbooks, PRDs, and code comments. An appendix provides a ready-to-use prompt that regenerates a Colab notebook with clean terminal outputs and robust fallbacks—helping practitioners build systems that are clear to operate, easy to audit, and hard to break.
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-advanced_sequential_reasoning-v01/ADVANCED_SEQUENTIAL_REASONING.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-advanced_sequential_reasoning-v01/ADVANCED_SEQUENTIAL_REASONING.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Advanced Sequential Reasoning* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-advanced_sequential_reasoning-v01
 
-BibTeX  
-@article{reynoso_advanced_sequential_reasoning_2025_v01,  
-  author = {Alejandro Reynoso},  
-  title = {Advanced Sequential Reasoning},  
-  year = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url = {https://github.com/alexdibol/papers/releases/tag/papers-advanced_sequential_reasoning-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_advanced_sequential_reasoning_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Advanced Sequential Reasoning},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-advanced_sequential_reasoning-v01}
 }
+```
 
 ---
 
 ## 3) Basic Molecular Models
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/paper-basic_molecular_models-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-basic_molecular_reasoning-v01)
 
 ### Abstract
 We present a rigorous mathematical framework for **quantum-inspired optimization of reasoning architectures** in artificial intelligence systems. By embedding graph-theoretic reasoning structures into a high-dimensional **Hilbert space** and employing **quantum random-walk dynamics**, we obtain provable **quadratic speedups** over classical optimization methods. The approach establishes a **bijective mapping** between reasoning architectures and quantum mechanical systems, enabling **variational quantum algorithms** to discover optimal reasoning pathways. Theoretical analysis links **quantum interference** to optimization landscape geometry, and experiments on benchmark problems demonstrate significant performance improvements. Applications include **neural architecture search**, **multi-objective optimization**, and **distributed AI**.  
 Keywords: quantum computing, reasoning architectures, random walks, optimization theory, artificial intelligence.
 
 ### Download
-PDF (latest asset): https://github.com/alexdibol/papers/releases/latest/download/BASIC_MOLECULAR_MODELS.pdf  
-(For a fixed version, attach to the tagged release and use that asset URL.)
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-basic_molecular_reasoning-v01/BASIC_MOLECULAR_MODELS.pdf)  
 
 ### How to Cite
-APA  
-Reynoso, A. (2025). *Basic Molecular Models* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/paper-basic_molecular_models-v01
+**APA**  
+Reynoso, A. (2025). *Basic Molecular Models* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-basic_molecular_reasoning-v01
 
-BibTeX  
-@article{reynoso_basic_molecular_models_2025_v01,  
-  author = {Alejandro Reynoso},  
-  title = {Basic Molecular Models},  
-  year = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url = {https://github.com/alexdibol/papers/releases/tag/paper-basic_molecular_models-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_basic_molecular_models_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Basic Molecular Models},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-basic_molecular_reasoning-v01}
 }
+```
 
 ---
 
 ## 4) Biological Systems in Financial Reasoning
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-biological_system_in_finance-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-biological_system_in_finance-v01)
 
 ### Abstract
 This paper advances a **biological-systems blueprint** for Reasoning AI in finance, arguing that robust decision-making emerges from the **organizing principles of living systems**. We propose a modular architecture grounded in **homeostasis/allostasis** for risk and liquidity control; **immune surveillance** for anomaly detection and regulatory compliance; **neuromodulation** for regime-aware exploration, learning rates, and global gain control; **metabolism** for capital, compute, and data budgeting and allocation; and **swarm intelligence** for decentralized search and execution. We specify **neuroplasticity mechanisms**—Hebbian updates, synaptic consolidation, and metaplastic regulation—that adapt policies across shifting regimes while preserving stability margins, provenance, and audit trails. Notebook-guided modules map code cells to figures, diagnostics, and evaluation protocols for **reproducibility and institutional auditability**. Case studies in portfolio risk budgeting, RegTech surveillance, liquidity “metabolism,” and decentralized execution show improved disturbance rejection, lower false alarms, interpretable regime shifts, and graceful degradation under stress. We outline governance patterns—human-in-the-loop review, autonomy gates, and reversible actions—for deployment under the **EU AI Act** and analogous regimes. Contributions: (i) a principled translation from systems biology to financial reasoning tasks; (ii) an algorithmic layer unifying control, immune learning, neuromodulation, and swarms; (iii) a reproducible protocol tying every artifact to source code.
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-biological_system_in_finance-v01/BIOLOGICAL_SYSTEMS_IN_FINANCIAL_REASONING.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-biological_system_in_finance-v01/BIOLOGICAL_SYSTEMS_IN_FINANCIAL_REASONING.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Biological Systems in Financial Reasoning* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-biological_system_in_finance-v01
 
-BibTeX  
-@article{reynoso_biological_systems_financial_reasoning_2025_v01,  
-  author = {Alejandro Reynoso},  
-  title = {Biological Systems in Financial Reasoning},  
-  year = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url = {https://github.com/alexdibol/papers/releases/tag/papers-biological_system_in_finance-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_biological_systems_financial_reasoning_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Biological Systems in Financial Reasoning},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-biological_system_in_finance-v01}
 }
+```
 
 ---
 
 ## 5) Emergence Engineering — Controlling the Big Bang
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-emergence_engineering-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-emergence_engineering-v01)
 
 ### Abstract
 There is a moment in the life of a growing mind—human or machine—when scattered knowledge becomes a path, a path becomes a road, and the road crosses a chasm that once seemed impassable. Observers of large language models know this moment as **emergence**: a system that once struggled with multi-step problems begins to reason in stages, plan, and connect. This essay is a **field guide to that “magic” without equations**. Using analogies rather than math, it explains why abilities appear suddenly—not as quantum leaps, but as **bridges opening inside an invisible landscape**. It then asks a design question: if bridges can be understood, **can we draw them on the map beforehand?** Inspired by cosmology, the essay proposes **engineering the “initial conditions”** of a model’s inner world—the **Big Bang of its representation space**—so that later structures form with straighter roads, stronger bridges, and fewer detours. The invitation is to build **maps first, models second**: a practical blueprint for **designing emergence** rather than merely waiting for it.
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-emergence_engineering-v01/CONTROLING_THE_BIG_BANG.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-emergence_engineering-v01/CONTROLING_THE_BIG_BANG.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Emergence Engineering — Controlling the Big Bang* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-emergence_engineering-v01
 
-BibTeX  
-@article{reynoso_emergence_engineering_2025_v01,  
-  author = {Alejandro Reynoso},  
-  title = {Emergence Engineering — Controlling the Big Bang},  
-  year = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url = {https://github.com/alexdibol/papers/releases/tag/papers-emergence_engineering-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_emergence_engineering_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Emergence Engineering — Controlling the Big Bang},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-emergence_engineering-v01}
+}
+```
+
+---
 
 ## 6) Grover-Inspired Safe Portfolio Search
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-grover_safe_portfolio_search-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-grover_safe_portfolio_search-v01)
 
 ### Abstract
 This paper is an **instructional case study** for teaching **quantum-inspired optimization** in finance. It is **not** investment advice, a trading strategy, or a claim of quantum advantage in live markets. The goal is to document a method that:  
@@ -162,132 +187,154 @@ This paper is an **instructional case study** for teaching **quantum-inspired op
 We provide a self-contained mathematical treatment of the portfolio encoding, cost model, oracle design, conformal guarantees, and a simple analysis of **imperfect marking** in Grover-style amplification. On **synthetic markets with realistic microstructure**, the pipeline is competitive—and sometimes better—than a calibrated Top-K baseline under identical exact-check budgets, with **reduced variance** due to safety gating. The contribution is **pedagogical and methodological**: a blueprint with guardrails and diagnostics that prevent error amplification and can later be lifted toward genuine quantum implementations as hardware and I/O constraints permit.
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-grover_safe_portfolio_search-v01/GROVER.INSPIRED.SAFE.PORFOLIO.SEARCH.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-grover_safe_portfolio_search-v01/GROVER.INSPIRED.SAFE.PORFOLIO.SEARCH.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Grover-Inspired Safe Portfolio Search* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-grover_safe_portfolio_search-v01
 
-BibTeX  
-@article{reynoso_grover_safe_portfolio_search_2025_v01,  
-  author = {Alejandro Reynoso},  
-  title  = {Grover-Inspired Safe Portfolio Search},  
-  year   = {2025},  
-  version= {v01},  
-  publisher = {GitHub},  
-  url    = {https://github.com/alexdibol/papers/releases/tag/papers-grover_safe_portfolio_search-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_grover_safe_portfolio_search_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Grover-Inspired Safe Portfolio Search},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-grover_safe_portfolio_search-v01}
 }
+```
+
+---
 
 ## 7) Human–AI Partnership in Financial Decision-Making
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-human_ai_parnership-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-human_ai_parnership-v01)
 
 ### Abstract
 This chapter argues that the next frontier in financial decision-making is **neither fully automated nor purely human**, but a **rigorously engineered partnership** between analysts, institutions, and reasoning-capable AI systems. We synthesize literature across **ML, decision theory, HCI, and governance** to propose a layered collaboration architecture: **(1) data & knowledge bases; (2) model & retrieval; (3) reasoning & planning; (4) decision, risk & control; (5) oversight & assurance**. We present a taxonomy of reasoning capabilities—**tool-augmented chains of thought, self-critique & multi-agent debate, graph & causal reasoning, and quantum-inspired methods**—and map them to use cases in **research, trading, risk, credit, compliance, and audit**.  
 To operationalize the framework, we specify **interaction protocols**, **autonomy gates by risk tier**, and evaluation instruments that track **decision quality, calibration, robustness, fairness, cost, and latency**. Case studies in **REIT analytics** and **sequential compliance** demonstrate end-to-end workflows with **verifiable provenance** and regulator-facing artifacts. We show how value accrues when institutions shift from **ad-hoc prompting** to **disciplined systems engineering**: explicit objectives, guarded tool access, controllable memory, versioned policies, and observable execution. We detail governance interfaces—**decision logs, model/system cards, standardized attestations**—to support internal audit, investor reporting, and supervisory review without sacrificing speed or confidentiality. The chapter closes with adoption guidance, policy guardrails aligned to emerging regulation, and a research agenda on **multi-agent orchestration, incentives, and hardware-accelerated reasoning**—a practical blueprint for human–AI teams that are **auditable by default, adaptive under uncertainty, and aligned to fiduciary and societal constraints**.
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-human_ai_parnership-v01/HUMAN.AI.PARTNERSHIP.IN.FINANCIAL.DECISION.MAKING.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-human_ai_parnership-v01/HUMAN.AI.PARTNERSHIP.IN.FINANCIAL.DECISION.MAKING.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Human–AI Partnership in Financial Decision-Making* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-human_ai_parnership-v01
 
-BibTeX  
-@article{reynoso_human_ai_partnership_finance_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Human–AI Partnership in Financial Decision-Making},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-human_ai_parnership-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_human_ai_partnership_finance_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Human–AI Partnership in Financial Decision-Making},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-human_ai_parnership-v01}
 }
+```
 
 ---
 
 ## 8) Emergence by Design — Implementation of a Manifold Specification Language
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-emergence_by_design-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-emergence_by_design-v01)
 
 ### Abstract
 New abilities in large language models often appear to “switch on” as scale increases. This paper argues those jumps **need not be accidental**. Within a transformer, concepts inhabit an internal **manifold (map)** and attention lays down **roads** that move information between them. Rather than training and hoping a good map emerges, we **specify the target map first**: straight, high-capacity roads for correct reasoning; robust **bridges** between key concepts; and **guardrails** against fabricated facts. We then show how to **compile** that specification into architecture, initialization, and training objectives so the learned internal map **matches the design**. In short, we can **engineer emergence** by shaping the **geometry, topology, and spectral properties** of the model’s internal world.
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-emergence_by_design-v01/IMPLEMENTATION_OF_A_MANIFOLD_SPECIFICATION_LANGUAGE.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-emergence_by_design-v01/IMPLEMENTATION_OF_A_MANIFOLD_SPECIFICATION_LANGUAGE.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Emergence by Design — Implementation of a Manifold Specification Language* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-emergence_by_design-v01
 
-BibTeX  
-@article{reynoso_emergence_by_design_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Emergence by Design — Implementation of a Manifold Specification Language},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-emergence_by_design-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_emergence_by_design_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Emergence by Design — Implementation of a Manifold Specification Language},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-emergence_by_design-v01}
 }
+```
+
+---
 
 ## 9) Mathematical Structures for Financial Reasoning
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-mathematical_structures_financial_reasoning-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-mathematical_structures_financial_reasoning-v01)
 
 ### Abstract
 This paper examines the application of **rigorous mathematical structures** as frameworks for **systematic reasoning** in financial analysis. We investigate how **category theory**, **lattice theory**, **information theory**, and **algebraic topology** can provide **formal constraints** and **optimization criteria** for reasoning-path design. Through critical analysis of theoretical foundations and practical implementations, we demonstrate both the **promising applications** and the **limitations** of mathematically structured approaches to financial decision-making. The framework is illustrated via a comprehensive implementation that guides **large language models** through disciplined reasoning processes, including a detailed **REIT liquidity management** case study under stress conditions.  
 **Keywords:** mathematical reasoning, financial analysis, category theory, lattice theory, information theory, structured decision-making, artificial intelligence.
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-mathematical_structures_financial_reasoning-v01/MATHEMATICAL_STRUCTRURES.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-mathematical_structures_financial_reasoning-v01/MATHEMATICAL_STRUCTRURES.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Mathematical Structures for Financial Reasoning* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-mathematical_structures_financial_reasoning-v01
 
-BibTeX  
-@article{reynoso_mathematical_structures_financial_reasoning_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Mathematical Structures for Financial Reasoning},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-mathematical_structures_financial_reasoning-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_mathematical_structures_financial_reasoning_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Mathematical Structures for Financial Reasoning},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-mathematical_structures_financial_reasoning-v01}
+}
+```
+
+---
 
 ## 10) Abstract Mathematical Structures for Financial Decision-Making
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-abstract_math_financial_decision-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-abstract_math_financial_decision-v01)
 
 ### Abstract
 This paper examines the use of **abstract yet powerful mathematical structures** as frameworks for **systematic reasoning** in financial analysis. We explore how concepts from **category theory**, **lattice theory**, **information theory**, and **algebraic topology** provide **formal blueprints** for designing robust, auditable, and optimized analytical processes—imposing **constraints** and **optimization criteria** on reasoning-path design. Through critical analysis of theoretical foundations and practical implementations, we demonstrate both the **promising applications** and **significant limitations** of mathematically structured approaches to financial decision-making. The framework is instantiated via a comprehensive implementation that guides **LLMs** through disciplined reasoning workflows, culminating in a detailed **REIT liquidity management** case study under severe stress. The aim is to **bridge abstract mathematics and real-world finance**, yielding more reliable and defensible decisions.  
 **Keywords:** mathematical reasoning, financial analysis, category theory, lattice theory, information theory, structured decision-making, artificial intelligence, LLM reasoning.
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-abstract_math_financial_decision-v01/MATHEMATICAL_STRUCTURES_DIDACTIC.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-abstract_math_financial_decision-v01/MATHEMATICAL_STRUCTURES_DIDACTIC.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Abstract Mathematical Structures for Financial Decision-Making* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-abstract_math_financial_decision-v01
 
-BibTeX  
-@article{reynoso_abstract_math_financial_decision_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Abstract Mathematical Structures for Financial Decision-Making},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-abstract_math_financial_decision-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_abstract_math_financial_decision_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Abstract Mathematical Structures for Financial Decision-Making},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-abstract_math_financial_decision-v01}
 }
+```
+
+---
 
 ## 11) Molecular Reasoning — Contrastive Methods
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-contrastive-molecular-reasoning-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-contrastive-molecular-reasoning-v01)
 
 ### Abstract
 This paper introduces a framework for **understanding and retrieving reasoning patterns** in financial decision-making via **contrastive learning** and **embedding spaces**. We define **“reasoning molecules”**—structured units of logical thought—represented and analyzed in high-dimensional spaces. A **dual-encoder architecture** ingests structural features and semantic content to form a unified **64-dimensional embedding space** where reasoning patterns cluster by logical properties. Using **synthetic query generation** and contrastive objectives, we show how professionals can analyze, retrieve, and interpret complex reasoning. As a pedagogical proxy for financial analysis, we validate with **Sherlock Holmes**-style detective reasoning and demonstrate separability across **deductive, observational, eliminative, and verificational** modes. The result enables **sophisticated retrieval** of reasoning patterns by semantic similarity with implications for **financial education, risk assessment,** and next-generation **decision-support systems**.
@@ -295,27 +342,31 @@ This paper introduces a framework for **understanding and retrieving reasoning p
 **Keywords:** contrastive learning, reasoning molecules, dual-encoder, embeddings, financial decision-making, retrieval, Sherlock Holmes
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-contrastive-molecular-reasoning-v01/MOLECULAR.REASONING.CONTRASTIVE.METHODS.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-contrastive-molecular-reasoning-v01/MOLECULAR.REASONING.CONTRASTIVE.METHODS.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Molecular Reasoning — Contrastive Methods* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-contrastive-molecular-reasoning-v01
 
-BibTeX  
-@article{reynoso_molecular_reasoning_contrastive_methods_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Molecular Reasoning — Contrastive Methods},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-contrastive-molecular-reasoning-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_molecular_reasoning_contrastive_methods_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Molecular Reasoning — Contrastive Methods},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-contrastive-molecular-reasoning-v01}
+}
+```
+
+---
 
 ## 12) Multi-Agent Topology — Mathematical Structures for Collaborative Financial Analysis
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/paper-multi_abstract_math_agents-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/paper-multi_abstract_math_agents-v01)
 
 ### Abstract
 This research presents a **multi-agent computational framework** that uses specialized **mathematical reasoning structures** for collaborative financial analysis. We introduce four distinct intelligent agents—rooted in **lattice theory**, **category theory**, **information theory**, and **algebraic topology**—to tackle complex investment decisions systematically. Through comprehensive case studies, including the **$2.8B TechTarget Corp acquisition** analysis, we show how mathematical specialization delivers **broader analytical coverage**, **stronger error detection**, and **improved decision quality**, while also revealing coordination challenges and implementation considerations. Across **60 financial scenarios**, the framework achieves **96% of human expert team performance** and an **18% improvement over single-agent approaches**. We conclude with **actionable deployment guidelines** for institutional finance environments.
@@ -323,27 +374,31 @@ This research presents a **multi-agent computational framework** that uses speci
 **Keywords:** multi-agent systems, lattice theory, category theory, information theory, algebraic topology, financial analysis, decision support
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/paper-multi_abstract_math_agents-v01/MULTI_AGENT_TOPOLOGY.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/paper-multi_abstract_math_agents-v01/MULTI_AGENT_TOPOLOGY.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Multi-Agent Topology — Mathematical Structures for Collaborative Financial Analysis* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/paper-multi_abstract_math_agents-v01
 
-BibTeX  
-@article{reynoso_multi_agent_topology_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Multi-Agent Topology — Mathematical Structures for Collaborative Financial Analysis},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/paper-multi_abstract_math_agents-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_multi_agent_topology_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Multi-Agent Topology — Mathematical Structures for Collaborative Financial Analysis},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/paper-multi_abstract_math_agents-v01}
+}
+```
+
+---
 
 ## 13) Quantum Attention & Cognitive Pattern Discovery — A Unified Quantum-Inspired Reasoning Framework
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-unified_quantum_reasoning-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-unified_quantum_reasoning-v01)
 
 ### Abstract
 Strategic reasoning is often treated as an ineffable art, yet real-world outcomes suggest it is **learnable and optimizable**. This paper presents a unified framework that models **reasoning molecules**—structured patterns of thought—as objects in a **high-dimensional Hilbert space**, and applies a quantum-inspired optimization pipeline (**Quantum Random Walk**, **Grover-style amplitude amplification**, **Variational Quantum Eigensolver**) to discover and refine effective cognitive strategies. Concretely, we: (i) extract reasoning molecules from the **Sherlock Holmes** canon; (ii) learn joint **structural + semantic embeddings** via a dual-encoder with multi-head attention; and (iii) lift these embeddings into a **quantum state representation** supporting interference-driven exploration and variational refinement. We provide **complexity bounds** and **convergence guarantees** using a formulation of reasoning states in complex projective space with **Fubini–Study geometry**, and analyze pipeline error sources. Empirically, over fifteen molecules from five stories, we achieve **R² > 0.7** for quality prediction and **> 80%** task success, while an **8-qubit encoding** enables a 256-dimensional search space with **quadratic speedups** relative to classical baselines. We argue this realizes a **Quantum Attention** mechanism over the space of human cognition, enabling domain-tailored reasoning subspaces (investigation, diagnosis, strategic decision-making). Technical definitions, operators, and theorems are consolidated in the appendices to preserve narrative clarity while maintaining rigor.
@@ -351,27 +406,31 @@ Strategic reasoning is often treated as an ineffable art, yet real-world outcome
 **Keywords:** quantum-inspired optimization, reasoning molecules, dual-encoder embeddings, quantum random walk, Grover amplification, VQE, Fubini–Study geometry, cognitive strategy
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-unified_quantum_reasoning-v01/QUANTUM.ATTENTION.AND.COGNITIVE.PATTERN.DISCOVERY.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-unified_quantum_reasoning-v01/QUANTUM.ATTENTION.AND.COGNITIVE.PATTERN.DISCOVERY.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Quantum Attention & Cognitive Pattern Discovery — A Unified Quantum-Inspired Reasoning Framework* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-unified_quantum_reasoning-v01
 
-BibTeX  
-@article{reynoso_quantum_attention_cognitive_patterns_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Quantum Attention \& Cognitive Pattern Discovery — A Unified Quantum-Inspired Reasoning Framework},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-unified_quantum_reasoning-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_quantum_attention_cognitive_patterns_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Quantum Attention \& Cognitive Pattern Discovery — A Unified Quantum-Inspired Reasoning Framework},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-unified_quantum_reasoning-v01}
+}
+```
+
+---
 
 ## 14) Quantum-Enhanced Cognitive Amplification
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-quantum_enhanced_reasoning_systems-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-quantum_enhanced_reasoning_systems-v01)
 
 ### Abstract
 We introduce an architecture that leverages **quantum computing principles** to amplify **human reasoning**. The system lifts classical **contrastive learning of reasoning patterns** into a **quantum-optimized** pipeline capable of exploring combinatorially large solution spaces via **superposition**, **interference**, and **quantum optimization**. It comprises four integrated phases:  
@@ -384,26 +443,31 @@ Experiments indicate **order-of-magnitude speedups (≈50×–10,000×)** over c
 **Keywords:** Quantum Computing, Reasoning Systems, Contrastive Learning, Quantum Random Walks, Grover’s Algorithm, Variational Quantum Eigensolvers, Cognitive Amplification.
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-quantum_enhanced_reasoning_systems-v01/QUANTUM.ENHANCED.COGNITIVE.AMPLIFICATION.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-quantum_enhanced_reasoning_systems-v01/QUANTUM.ENHANCED.COGNITIVE.AMPLIFICATION.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Quantum-Enhanced Cognitive Amplification* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-quantum_enhanced_reasoning_systems-v01
 
-BibTeX  
-@article{reynoso_quantum_enhanced_cognitive_amplification_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Quantum-Enhanced Cognitive Amplification},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-quantum_enhanced_reasoning_systems-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_quantum_enhanced_cognitive_amplification_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Quantum-Enhanced Cognitive Amplification},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-quantum_enhanced_reasoning_systems-v01}
 }
+```
+
+---
 
 ## 15) Quantum Hidden Markov Models for Financial Regime Detection
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/paper-quantum_hmm-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/paper-quantum_hmm-v01)
 
 ### Abstract
 This paper introduces a **quantum-enhanced Hidden Markov Model (QHMM)** for market regime detection and algorithmic trading. Unlike traditional approaches that rely solely on technical signals or classical HMMs (e.g., Simmons), the proposed QHMM fuses **observable market features** and **latent regimes** within a **parameterized quantum circuit** leveraging **entanglement** and **interference**. Real-valued indicators and binary stock signals are mapped to predefined regimes (**Bull, Normal, Volatile, Bear**), enabling the model to capture **nonlinear correlations** and **superpositional market states** that classical models struggle to represent. We document substantial **interference effects** that differentiate QHMM information processing from classical HMMs.  
@@ -412,27 +476,31 @@ In backtests on **SPY**, the QHMM often converges to **buy-and-hold** during per
 **Keywords:** quantum HMM, regime detection, quantum circuits, entanglement, interference, algorithmic trading, SPY backtest
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/paper-quantum_hmm-v01/QUANTUM.HIDDEN.MARKOV.MODELS.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/paper-quantum_hmm-v01/QUANTUM.HIDDEN.MARKOV.MODELS.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Quantum Hidden Markov Models for Financial Regime Detection* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/paper-quantum_hmm-v01
 
-BibTeX  
-@article{reynoso_quantum_hmm_finance_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Quantum Hidden Markov Models for Financial Regime Detection},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/paper-quantum_hmm-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_quantum_hmm_finance_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Quantum Hidden Markov Models for Financial Regime Detection},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/paper-quantum_hmm-v01}
+}
+```
+
+---
 
 ## 16) Quantum-Inspired Continuous Combinatorics — Agentic Optimization via Hamiltonian Mappings
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/paper-quantum_agentic_optimization_continuous_combinatorics_hamiltonian_mappings-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/paper-quantum_agentic_optimization_continuous_combinatorics_hamiltonian_mappings-v01)
 
 ### Abstract
 This paper proposes a portfolio-optimization framework that unifies **quantum-inspired combinatorics**, **agentic modularity**, and **financial strategy encoding** via **Hamiltonian mappings**. We introduce **continuous combinatorics**—a single optimization-selection process inspired by **QAOA**—implemented inside a fully modular **8-agent architecture**. Investment strategies are **mapped to Hamiltonians**; the space of permissible Hamiltonians is studied as a **latent manifold of investment logic**; and we outline foundations for **reverse mappings** from observed financial outcomes back to abstract Hamiltonians. Using **sentiment-driven inputs** and **classical simulation of quantum behavior**, the framework shows how quantum principles can enhance modeling while remaining **interpretable, scalable**, and **extensible** toward **topological generalizations**.
@@ -440,54 +508,62 @@ This paper proposes a portfolio-optimization framework that unifies **quantum-in
 **Keywords:** quantum-inspired optimization, continuous combinatorics, Hamiltonians, QAOA, multi-agent systems, portfolio optimization, sentiment signals
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/paper-quantum_agentic_optimization_continuous_combinatorics_hamiltonian_mappings-v01/QUANTUM.INSPIRED.CONTINUOUS.COMBINATORICS.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/paper-quantum_agentic_optimization_continuous_combinatorics_hamiltonian_mappings-v01/QUANTUM.INSPIRED.CONTINUOUS.COMBINATORICS.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Quantum-Inspired Continuous Combinatorics — Agentic Optimization via Hamiltonian Mappings* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/paper-quantum_agentic_optimization_continuous_combinatorics_hamiltonian_mappings-v01
 
-BibTeX  
-@article{reynoso_quantum_inspired_continuous_combinatorics_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Quantum-Inspired Continuous Combinatorics — Agentic Optimization via Hamiltonian Mappings},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/paper-quantum_agentic_optimization_continuous_combinatorics_hamiltonian_mappings-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_quantum_inspired_continuous_combinatorics_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Quantum-Inspired Continuous Combinatorics — Agentic Optimization via Hamiltonian Mappings},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/paper-quantum_agentic_optimization_continuous_combinatorics_hamiltonian_mappings-v01}
+}
+```
+
+---
 
 ## 17) Quantum–Non-Quantum Hybrid Decision Making
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/paper-neural_quantum_hybrid_decision_models-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/paper-neural_quantum_hybrid_decision_models-v01)
 
 ### Abstract
 We present a **systematic framework** for optimizing **strategic reasoning** using **quantum-enhanced computational methods**. Treating reasoning patterns as **molecular structures in high-dimensional spaces** enables systematic discovery of **optimal cognitive architectures** for business decision-making. A three-stage **quantum pipeline** delivers a **15.6× speedup** over classical methods while maintaining **91% solution quality**. Applications show measurable gains in **merger analysis** (**+23% accuracy**), **crisis management** (**60% faster response**), and **innovation strategy** development. The result is a **practical tool** for competitive advantage: **quantum reasoning optimization** that augments institutional decision-making under uncertainty.  
 **Keywords:** quantum computing, strategic decision-making, reasoning optimization, artificial intelligence, business strategy, competitive advantage.
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/paper-neural_quantum_hybrid_decision_models-v01/QUANTUM.NON.QUANTUM.HYBRID.DECISION.MAKING.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/paper-neural_quantum_hybrid_decision_models-v01/QUANTUM.NON.QUANTUM.HYBRID.DECISION.MAKING.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Quantum–Non-Quantum Hybrid Decision Making* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/paper-neural_quantum_hybrid_decision_models-v01
 
-BibTeX  
-@article{reynoso_quantum_non_quantum_hybrid_decision_making_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Quantum–Non-Quantum Hybrid Decision Making},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/paper-neural_quantum_hybrid_decision_models-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_quantum_non_quantum_hybrid_decision_making_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Quantum–Non-Quantum Hybrid Decision Making},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/paper-neural_quantum_hybrid_decision_models-v01}
+}
+```
+
+---
 
 ## 18) Quantum-Inspired Trading and Investing
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-quantum_inspired_trading_investing-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-quantum_inspired_finance-v01)
 
 ### Abstract
 This paper develops a **quantum-inspired framework for quantitative finance** that operationalizes the primitives of **superposition, entanglement, and interference** within tractable, fully **classical** algorithms. We formalize **strategy Hamiltonians** for momentum, contrarian, and hybrid allocation; encode **portfolio constraints** and **turnover costs** as penalty terms; and simulate **QAOA-style** updates to explore combinatorial weight landscapes. **Interference encoders** translate phase structure in returns into **regime-aware signals**, while **entanglement analogues** capture cross-asset dependence beyond covariance via **network-regularized couplings**. Implementations are released in a companion **Colab** notebook for end-to-end reproducibility.  
@@ -496,28 +572,31 @@ Across equity and multi-asset datasets, we benchmark against **mean–variance**
 **Keywords:** quantum-inspired finance, Hamiltonians, QAOA-style optimization, interference encoders, entanglement analogues, portfolio construction, risk management
 
 ### Download
-PDF (latest): https://github.com/alexdibol/papers/releases/latest/download/QUANTUM_INSPIRED_TRADING_AND_INVESTING.pdf  
-(If you prefer a fixed version, replace with the asset URL from the tagged release above.)
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-quantum_inspired_finance-v01/QUANTUM_INSPIRED_TRADING_AND_INVESTING.pdf)  
 
 ### How to Cite
-APA  
-Reynoso, A. (2025). *Quantum-Inspired Trading and Investing* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-quantum_inspired_trading_investing-v01
+**APA**  
+Reynoso, A. (2025). *Quantum-Inspired Trading and Investing* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-quantum_inspired_finance-v01
 
-BibTeX  
-@article{reynoso_quantum_inspired_trading_investing_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Quantum-Inspired Trading and Investing},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-quantum_inspired_trading_investing-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_quantum_inspired_trading_investing_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Quantum-Inspired Trading and Investing},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-quantum_inspired_finance-v01}
 }
+```
 
+---
 
 ## 19) Microsecond Structural Reasoning for High-Frequency Trading (MSR)
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-structural_reasoning_hft-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-structural_reasoning_hft-v01)
 
 ### Abstract
 High-frequency trading demands **microsecond decisions under adversarial, latency-constrained conditions**. We present **Microsecond Structural Reasoning (MSR)**, an integrated architecture combining:  
@@ -530,28 +609,31 @@ An **event-driven evaluation harness** applies regime-tagged windows and stress 
 **Keywords:** high-frequency trading, market microstructure, latency-aware reasoning, liquidity graphs, cross-asset bonds, meta-reasoner, stress testing
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-structural_reasoning_hft-v01/REASONING_HFT_MODELS.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-structural_reasoning_hft-v01/REASONING_HFT_MODELS.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Microsecond Structural Reasoning for High-Frequency Trading (MSR)* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-structural_reasoning_hft-v01
 
-BibTeX  
-@article{reynoso_msr_hft_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Microsecond Structural Reasoning for High-Frequency Trading (MSR)},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-structural_reasoning_hft-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_msr_hft_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Microsecond Structural Reasoning for High-Frequency Trading (MSR)},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-structural_reasoning_hft-v01}
 }
+```
 
-
+---
 
 ## 20) Structural Reasoning for Institutional Asset Allocation
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-structural_reasoning_asset_allocation-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-structural_reasoning_asset_allocation-v01)
 
 ### Abstract
 Institutional investment increasingly demands systems that **reason over heterogeneous, latency-prone data** while respecting **tight operational and governance constraints**. This paper proposes a **modular reasoning framework** with three separable responsibilities:  
@@ -566,27 +648,31 @@ We provide a **results template** reporting headline metrics with **uncertainty 
 **Keywords:** asset allocation, reasoning systems, proper scoring rules, topology-aware regularization, agentic LLMs, auditability, cost-aware evaluation
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-structural_reasoning_asset_allocation-v01/REASONING_INVESTMENT.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-structural_reasoning_asset_allocation-v01/REASONING_INVESTMENT.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Structural Reasoning for Institutional Asset Allocation* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-structural_reasoning_asset_allocation-v01
 
-BibTeX  
-@article{reynoso_structural_reasoning_asset_allocation_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Structural Reasoning for Institutional Asset Allocation},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-structural_reasoning_asset_allocation-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_structural_reasoning_asset_allocation_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Structural Reasoning for Institutional Asset Allocation},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-structural_reasoning_asset_allocation-v01}
+}
+```
+
+---
 
 ## 21) Reasoning Models for Regulation Technology & Risk Management
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-reg_tech_risk_management-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-reg_tech_risk_management-v01)
 
 ### Abstract
 Financial institutions face expanding **regulatory obligations** and **technology risk** while modernizing with data-intensive, adaptive systems. The central challenge is bridging **natural-language policies** and **software that acts under uncertainty and change**. This paper presents a **reasoning-centric framework** for regulation and technology-risk management that unifies **policy representation**, **control evaluation**, and **sequential remediation**. We compose **symbolic rule checking**, **probabilistic scoring**, **graph-based consistency**, and **sequential decision processes** into an auditable **control plane**. A **policy graph** links obligations to executable tests, monitors, and evidence artifacts—enabling **policy-to-code traceability** and explanations by construction.  
@@ -595,27 +681,31 @@ A **Colab-based reference implementation** operationalizes data ingestion, const
 **Keywords:** RegTech, technology risk, policy graph, reasoning systems, compliance automation, monitoring & drift, auditability
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-reg_tech_risk_management-v01/REASONING_MODELS_IN_REGULATION_TECHNOLOGY.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-reg_tech_risk_management-v01/REASONING_MODELS_IN_REGULATION_TECHNOLOGY.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Reasoning Models for Regulation Technology & Risk Management* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-reg_tech_risk_management-v01
 
-BibTeX  
-@article{reynoso_regtech_reasoning_models_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Reasoning Models for Regulation Technology \& Risk Management},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-reg_tech_risk_management-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_regtech_reasoning_models_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Reasoning Models for Regulation Technology \& Risk Management},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-reg_tech_risk_management-v01}
+}
+```
+
+---
 
 ## 22) Structural Reasoning Models in Financial Risk Management
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-reasoning_financial_risk-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-reasoning_financial_risk-v01)
 
 ### Abstract
 This paper presents a **structural reasoning** framework for financial risk management that unifies four complementary paradigms:  
@@ -628,27 +718,31 @@ We formalize **states, events, and reaction dynamics**; define **curvature-aware
 **Keywords:** structural reasoning, financial risk, contagion graphs, topological risk landscapes, meta-learning, VaR/ES, governance
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-reasoning_financial_risk-v01/REASONING_MODELS_IN_RISK_MANAGEMENT.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-reasoning_financial_risk-v01/REASONING_MODELS_IN_RISK_MANAGEMENT.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Structural Reasoning Models in Financial Risk Management* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-reasoning_financial_risk-v01
 
-BibTeX  
-@article{reynoso_structural_reasoning_financial_risk_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Structural Reasoning Models in Financial Risk Management},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-reasoning_financial_risk-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_structural_reasoning_financial_risk_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Structural Reasoning Models in Financial Risk Management},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-reasoning_financial_risk-v01}
+}
+```
+
+---
 
 ## 23) Regime-Aware Quantum Encoders for Algorithmic Trading (Quant-Quant)
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-regime_aware_quantum_enconders_algo_trading-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-regime_aware_quantum_enconders_algo_trading-v01)
 
 ### Abstract
 This paper introduces **Quant-Quant**, an algorithmic trading approach that leverages **quantum circuit architecture discovery** for financial strategy selection. Rather than swapping classical neural networks for quantum analogs, Quant-Quant exploits **interference** and **superposition** to **evolve circuit topologies** whose interference patterns induce **emergent trading strategies**. By treating **topology selection** as the key design degree of freedom, quantum computers act as **strategy-optimization engines**, exploring combinations in parallel and allowing **constructive interference** to surface high-quality behaviors. A regime-aware encoder steers exploration across market conditions. Empirically, the system reports **212.98% annual returns**, **100.01% alpha**, and a **Sharpe ratio of 1.302**, supporting the case for quantum principles in financial contexts.
@@ -656,26 +750,31 @@ This paper introduces **Quant-Quant**, an algorithmic trading approach that leve
 **Keywords:** quantum encoders, interference, superposition, circuit topology, algorithmic trading, regime-aware optimization
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-regime_aware_quantum_enconders_algo_trading-v01/REGIME.AWARE.QUANTUM.ENCODERS.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-regime_aware_quantum_enconders_algo_trading-v01/REGIME.AWARE.QUANTUM.ENCODERS.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Regime-Aware Quantum Encoders for Algorithmic Trading (Quant-Quant)* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-regime_aware_quantum_enconders_algo_trading-v01
 
-BibTeX  
-@article{reynoso_regime_aware_quantum_encoders_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Regime-Aware Quantum Encoders for Algorithmic Trading (Quant-Quant)},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-regime_aware_quantum_enconders_algo_trading-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_regime_aware_quantum_encoders_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Regime-Aware Quantum Encoders for Algorithmic Trading (Quant-Quant)},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-regime_aware_quantum_enconders_algo_trading-v01}
 }
+```
+
+---
 
 ## 24) Semantic Ambiguity Resolution via Quantum-Inspired Attention
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-quantum_inspired_attention-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-quantum_inspired_attention-v01)
 
 ### Abstract
 This paper presents a **quantum-inspired** approach to NLP that simulates **entanglement** and **interference** across neighboring sentences to resolve **semantic ambiguity**, with emphasis on financial communications. We encode sentence triplets into mathematically **entangled representations**, inducing interference-like patterns that disambiguate contradictory or nuanced signals. Implemented entirely on **classical hardware**, the method achieves a **36.7% accuracy improvement** over classical baselines (**p < 0.004**) on adversarial ambiguity datasets. We develop and validate two complementary architectures:  
@@ -686,27 +785,31 @@ The results indicate advantages of quantum-inspired computation for language tas
 **Keywords:** quantum-inspired attention, semantic ambiguity, entanglement, interference, financial NLP, adversarial text, transformer foundations
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-quantum_inspired_attention-v01/SEMANTIC.AMBIGUITY.RESOLUTION.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-quantum_inspired_attention-v01/SEMANTIC.AMBIGUITY.RESOLUTION.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Semantic Ambiguity Resolution via Quantum-Inspired Attention* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-quantum_inspired_attention-v01
 
-BibTeX  
-@article{reynoso_quantum_inspired_attention_ambiguity_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Semantic Ambiguity Resolution via Quantum-Inspired Attention},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-quantum_inspired_attention-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_quantum_inspired_attention_ambiguity_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Semantic Ambiguity Resolution via Quantum-Inspired Attention},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-quantum_inspired_attention-v01}
+}
+```
+
+---
 
 ## 25) The Mathematics of Emergence
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-math_emergence_ai_intelligence-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-math_emergence_ai_intelligence-v01)
 
 ### Abstract
 Large language models sometimes appear to **“suddenly” acquire new abilities**—solving multi-step problems, planning, or explaining reasoning. This paper proposes a **map-and-roads** account. Inside a model, concepts lie on an internal **geometric map**, and **attention** builds roads that move information between them. Small models have messy maps with thin or broken roads across distant ideas; as models grow and data increases, the map **clarifies** and the roads **widen**. At a critical point, **new bridges** span old gaps, making long, multi-step routes traversable—observed as a jump in capability.  
@@ -715,27 +818,31 @@ We show how to **measure these bridges** using **spectral gaps** (networks), **t
 **Keywords:** emergence, spectral gaps, topology, geodesics, attention mechanisms, reasoning maps, model design
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-math_emergence_ai_intelligence-v01/THE_MATHEMATICS_OF_EMERGENCE.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-math_emergence_ai_intelligence-v01/THE_MATHEMATICS_OF_EMERGENCE.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *The Mathematics of Emergence* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-math_emergence_ai_intelligence-v01
 
-BibTeX  
-@article{reynoso_mathematics_of_emergence_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {The Mathematics of Emergence},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-math_emergence_ai_intelligence-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_mathematics_of_emergence_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {The Mathematics of Emergence},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-math_emergence_ai_intelligence-v01}
+}
+```
+
+---
 
 ## 26) Emerging Properties of AI Models in Corporate Finance
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-reasoning_corporate_finance-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-reasoning_corporate_finance-v01)
 
 ### Abstract
 This paper develops a **unified, production-oriented framework** for **emergent and autonomous AI** in corporate finance, translating advances in **neural architecture search** (differentiable, evolutionary, progressive NAS), **continual and meta-learning**, **self-organizing networks**, and **AGI-inspired reasoning** into **verifiable decision systems**. Anchored by a comprehensive implementation notebook (Chapter 6), we formalize financial decision problems under **non-stationarity** and **regulatory constraints**, and design **autonomy gates** that bind model behavior to **fiduciary, risk, and compliance** policies.
@@ -747,28 +854,32 @@ Empirically, case studies demonstrate value across **credit risk automation**, *
 **Keywords:** corporate finance, emergence, autonomy, NAS, continual learning, meta-learning, Growing Neural Gas, neural-symbolic, causal models, governance
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-reasoning_corporate_finance-v01/EMERGING_PROPERTIES_OF_AI_MODELS_IN_CORPORATE_FINANCE.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-reasoning_corporate_finance-v01/EMERGING_PROPERTIES_OF_AI_MODELS_IN_CORPORATE_FINANCE.pdf)  
+Also available under [an identical PDF release](https://github.com/alexdibol/papers/releases/tag/papers-emerging_reasoning_corporate_finance-v01).
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Emerging Properties of AI Models in Corporate Finance* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-reasoning_corporate_finance-v01
 
-BibTeX  
-@article{reynoso_emerging_ai_corporate_finance_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Emerging Properties of AI Models in Corporate Finance},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-reasoning_corporate_finance-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_emerging_ai_corporate_finance_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Emerging Properties of AI Models in Corporate Finance},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-reasoning_corporate_finance-v01}
 }
+```
 
-
+---
 
 ## 27) Generative AI in Corporate Finance
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-gen_ai_corporate_finance-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-gen_ai_corporate_finance-v01)
 
 ### Abstract
 This paper formalizes an **integrated research program** for applying **generative AI and LLMs** to strategic finance and corporate decision-making. We synthesize three complementary reasoning paradigms—**chain-of-thought valuation analysis**, **tree-of-thought strategic option evaluation**, and **tool-augmented financial analytics with real-time data**—into a **unified, auditable framework** for investment banking and corporate finance. The approach operationalizes **transparent assumption tracing**, **multi-branch scenario optimization**, and **cross-source validation** (market data, fundamentals, macro indicators, sentiment) to meet professional standards for **fairness opinions**, **capital allocation**, and **board-level strategy** under uncertainty.  
@@ -777,27 +888,31 @@ Methodologically, we specify **reproducible prompts**, **model-governance contro
 **Keywords:** generative AI, LLMs, corporate finance, valuation, strategy, governance, auditability, real-time data
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-gen_ai_corporate_finance-v01/GENERATIVE_AI_IN_CORPORATE_FINANCE.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-gen_ai_corporate_finance-v01/GENERATIVE_AI_IN_CORPORATE_FINANCE.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Generative AI in Corporate Finance* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-gen_ai_corporate_finance-v01
 
-BibTeX  
-@article{reynoso_generative_ai_corporate_finance_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Generative AI in Corporate Finance},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-gen_ai_corporate_finance-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_generative_ai_corporate_finance_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Generative AI in Corporate Finance},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-gen_ai_corporate_finance-v01}
+}
+```
+
+---
 
 ## 28) Introduction to Biological Intelligence Methods in Finance
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-bio_intelligence_finance-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-bio_intelligence_finance-v01)
 
 ### Abstract
 This paper presents a **contract-first framework** that brings **biological intelligence**—including **evolutionary computation**, **swarm search**, **cellular automata**, and **neural genetic programming**—into core **corporate-finance** decisions. Mandates are formalized as a **fitness–constraint contract** encoding risk-penalized free cash flow, liquidity buffers and covenant adherence, service levels, tax efficiency, and implementation frictions. **Hard constraints** are enforced via **constraint-preserving operators**; **soft preferences** set selection pressure—yielding policies that are **feasible**, **auditable**, and **robust** to regime shifts.  
@@ -807,26 +922,31 @@ Empirically, we propose **regime-aware rolling evaluations** with strong baselin
 **Keywords:** biological intelligence, evolutionary computation, swarm intelligence, cellular automata, neural genetic programming, corporate finance, governance
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-bio_intelligence_finance-v01/INTRODUCTION_TO_BIOLOGICAL_INTELLICENCE_METHODS_IN_FINANCE.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-bio_intelligence_finance-v01/INTRODUCTION_TO_BIOLOGICAL_INTELLICENCE_METHODS_IN_FINANCE.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Introduction to Biological Intelligence Methods in Finance* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-bio_intelligence_finance-v01
 
-BibTeX  
-@article{reynoso_bio_intelligence_finance_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Introduction to Biological Intelligence Methods in Finance},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-bio_intelligence_finance-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_bio_intelligence_finance_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Introduction to Biological Intelligence Methods in Finance},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-bio_intelligence_finance-v01}
 }
+```
+
+---
 
 ## 29) Introduction to Neural Methods in Corporate Finance
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-evolutionary_neural_corporate_finance-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-evolutionary_neural_corporate_finance-v01)
 
 ### Abstract
 This paper develops a **governance-native, AI-first framework** for corporate-finance decision-making. Rather than treating prediction as the end, the system couples **representation learning** with **fiduciary constraints** to deliver **calibrated, auditable recommendations** for funding, liquidity, capital structure, working capital, and strategy. Methodologically, we specify a **relation-aware transformer** for irregular, multi-modal financial data; **deep ensembles** with post-hoc calibration and **conformal coverage** for decision-grade uncertainty; **generative engines** (variational & diffusion) for **scenario and stress analysis**; and **neural causal discovery** with acyclicity and economic priors for **counterfactual reasoning**.  
@@ -835,27 +955,31 @@ We formalize **event-time data contracts**, **leakage guards**, and **rolling-or
 **Keywords:** corporate finance, relation-aware transformer, deep ensembles, conformal prediction, diffusion/variational generative models, neural causal discovery, model risk management, governance
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-evolutionary_neural_corporate_finance-v01/INTRODUCTION_TO_NEURAL_METHODS_IN_CORPORATE_FINANCE.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-evolutionary_neural_corporate_finance-v01/INTRODUCTION_TO_NEURAL_METHODS_IN_CORPORATE_FINANCE.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Introduction to Neural Methods in Corporate Finance* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-evolutionary_neural_corporate_finance-v01
 
-BibTeX  
-@article{reynoso_neural_methods_corporate_finance_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Introduction to Neural Methods in Corporate Finance},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-evolutionary_neural_corporate_finance-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_neural_methods_corporate_finance_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Introduction to Neural Methods in Corporate Finance},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-evolutionary_neural_corporate_finance-v01}
+}
+```
+
+---
 
 ## 30) Multi-Agent Reinforcement Learning for Corporate Finance
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-multi_agent_reinforcement_learning_finance-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-multi_agent_reinforcement_learning_finance-v01)
 
 ### Abstract
 We frame corporate finance as a **multi-agent, partially observable control problem** and build decision systems that integrate **multi-agent RL (MARL)**, **hierarchical RL (HRL)**, **neural attention for communication**, and **option-based temporal abstraction**. The architecture operationalizes **cooperation, competition, and governance** across canonical domains: investment-committee asset allocation, cross-unit credit risk, cross-border transfer pricing, IPO underwriting & bond bookbuilding, M&A valuation auctions, hierarchical capital allocation, multi-level budgeting, and corporate restructuring.  
@@ -865,27 +989,31 @@ Empirically, attention improves **consensus quality** and **risk-adjusted perfor
 **Keywords:** multi-agent reinforcement learning, hierarchical RL, attention, option-critic, governance, corporate finance, auctions, capital allocation
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-multi_agent_reinforcement_learning_finance-v01/MULTIAGENT_REINFORCEMENT_LEARNING.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-multi_agent_reinforcement_learning_finance-v01/MULTIAGENT_REINFORCEMENT_LEARNING.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Multi-Agent Reinforcement Learning for Corporate Finance* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-multi_agent_reinforcement_learning_finance-v01
 
-BibTeX  
-@article{reynoso_marl_corporate_finance_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Multi-Agent Reinforcement Learning for Corporate Finance},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-multi_agent_reinforcement_learning_finance-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_marl_corporate_finance_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Multi-Agent Reinforcement Learning for Corporate Finance},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-multi_agent_reinforcement_learning_finance-v01}
+}
+```
+
+---
 
 ## 31) Quantum-Inspired Corporate Finance
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-quantum_inspired_corporate_finance-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-quantum_inspired_corporate_finance-v01)
 
 ### Abstract
 This paper develops a **scientifically rigorous framework** for **quantum-inspired decision systems** in corporate finance. We formalize capital allocation, risk management, and governance as **structured optimization programs**—principally **Hamiltonian formulations**—and propose **hybrid pipelines** that combine **variational metaheuristics** with classical estimation and **constraint encoding**. The theoretical core specifies **agents, objectives, and information sets** under uncertainty, linking welfare-relevant criteria to implementable **loss functions** and **verifiable decision rules**. Methodologically, we characterize **computational complexity**, **identification assumptions**, and **convergence heuristics**, and provide an empirically disciplined protocol: **time-respecting splits**, benchmarked metrics, ablations, and uncertainty quantification. Using institutional datasets, we evaluate **economic significance** alongside statistical performance, isolate **mechanism-level contributions**, and test robustness to **hyperparameters**, **temporal drift**, and **adversarial stressors**. We embed **model-risk controls** (documentation, monitoring, human-in-the-loop oversight) within an enterprise **GRC workflow** aligned to auditability and disclosure. Managerial implications include **capital budgeting**, **liquidity policy**, and **risk transfer**; policy implications address transparency, market structure, and **supervisory expectations** for algorithmic governance. Contributions: (i) a **unifying formalism** connecting quantum-inspired optimization to finance theory; (ii) a **reproducible implementation stack** with model/system cards and audit trails; and (iii) evidence that **hybrid approaches** can deliver **decision-quality gains** while remaining interpretable, controllable, and compliant in production.
@@ -893,28 +1021,31 @@ This paper develops a **scientifically rigorous framework** for **quantum-inspir
 **Keywords:** quantum-inspired optimization, Hamiltonians, corporate finance, variational metaheuristics, GRC, model risk management, uncertainty quantification
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-quantum_inspired_corporate_finance-v01/QUANTUM_INSPIRED_CORPORATE_FINANCE.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-quantum_inspired_corporate_finance-v01/QUANTUM_INSPIRED_CORPORATE_FINANCE.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Quantum-Inspired Corporate Finance* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-quantum_inspired_corporate_finance-v01
 
-BibTeX  
-@article{reynoso_quantum_inspired_corporate_finance_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Quantum-Inspired Corporate Finance},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-quantum_inspired_corporate_finance-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_quantum_inspired_corporate_finance_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Quantum-Inspired Corporate Finance},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-quantum_inspired_corporate_finance-v01}
 }
+```
 
-
+---
 
 ## 32) White Paper — Implementing AI for Investment Banking & Corporate Finance
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-white_paper_implementation_ai_finance-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-white_paper_implementation_ai_finance-v01)
 
 ### Abstract
 This white paper provides a **practical, governance-first blueprint** for deploying **production-grade AI** across investment banking and corporate finance. We integrate an **enterprise reference architecture**—governed data foundations, **versioned feature stores**, reproducible model fabrics, resilient serving/orchestration, and **end-to-end observability/security**—with a rigorous **Model Risk Management (MRM)** lifecycle for regulated environments. The approach is **outcome-oriented**: every model is tied to verifiable **cash or risk metrics** (e.g., DSO reduction, cost-of-funds savings, capital efficiency) and monitored for **calibration, bias, drift, and resilience**.  
@@ -923,26 +1054,31 @@ Controls are mapped to **prudential**, **financial reporting**, and **data-prote
 **Keywords:** governance-first AI, MRM, feature stores, observability, SOX, GDPR, retrieval governance, LLM safety, RAAI, enterprise roadmap
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-white_paper_implementation_ai_finance-v01/WHITE_PAPER_FOR_IMPLEMENTING_AI_FOR_INVESTMENT_BANKING_AND_CORPORATE_FINANCE.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-white_paper_implementation_ai_finance-v01/WHITE_PAPER_FOR_IMPLEMENTING_AI_FOR_INVESTMENT_BANKING_AND_CORPORATE_FINANCE.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *White Paper — Implementing AI for Investment Banking & Corporate Finance* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-white_paper_implementation_ai_finance-v01
 
-BibTeX  
-@article{reynoso_white_paper_ai_corporate_finance_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {White Paper — Implementing AI for Investment Banking \& Corporate Finance},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-white_paper_implementation_ai_finance-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_white_paper_ai_corporate_finance_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {White Paper — Implementing AI for Investment Banking \& Corporate Finance},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-white_paper_implementation_ai_finance-v01}
 }
+```
+
+---
 
 ## 33) Basic Introduction to Quantum Clustering for Finance — A Maieutic Guide
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-quantum_classification_portfolio_diversification-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-quantum_classification_portfolio_diversification-v01)
 
 ### Abstract
 This paper offers an **accessible, question-driven introduction** to **quantum-inspired clustering** for financial practitioners. Through a **maieutic sequence of ten Q&As**, readers progress from “**What is a qubit in Hilbert space?**” to practical concerns like **feature encoding, algorithmic mechanics, limitations,** and **future directions**—without requiring prior quantum mechanics background. We explain how **Hilbert-space representations**, **superposition**, and **entanglement** provide novel mathematical frameworks for **high-dimensional financial datasets**. Using **company financial metrics** as concrete examples, we show how quantum-inspired clustering can encode **nonlinear relations** and **complex correlations** that traditional Euclidean clustering may overlook.  
@@ -951,27 +1087,31 @@ Implementation guidance covers **data preprocessing**, **encoding strategies**, 
 **Keywords:** quantum-inspired clustering, Hilbert space, superposition, entanglement, financial datasets, portfolio diversification, risk segmentation, regime detection
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-quantum_classification_portfolio_diversification-v01/BASIC_INTROUCTION_TO_QUANTUM_CLUSTERING.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-quantum_classification_portfolio_diversification-v01/BASIC_INTROUCTION_TO_QUANTUM_CLUSTERING.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Basic Introduction to Quantum Clustering for Finance — A Maieutic Guide* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-quantum_classification_portfolio_diversification-v01
 
-BibTeX  
-@article{reynoso_basic_quantum_clustering_finance_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Basic Introduction to Quantum Clustering for Finance — A Maieutic Guide},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-quantum_classification_portfolio_diversification-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_basic_quantum_clustering_finance_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Basic Introduction to Quantum Clustering for Finance — A Maieutic Guide},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-quantum_classification_portfolio_diversification-v01}
+}
+```
+
+---
 
 ## 34) Emerging Intelligent Structures in Finance — Multi-Agent Reinforcement Learning
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-emerging_intelligence_marl-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-emerging_intelligence_marl-v01)
 
 ### Abstract
 We study **emerging market structures** through **multi-agent reinforcement learning (MARL)** across two domains: **market microstructure** and **corporate acquisition strategy**. Both are cast as **discounted Markov games** (and **Dec-POMDPs** under partial observability). A learning stack progresses from **tabular Q-learning** to **policy optimization** with **centralized training, decentralized execution**, combining **value decomposition** for cooperation, **counterfactual baselines** for mixed incentives, **population training/mean-field** methods for strategic diversity, **risk-sensitive & constrained objectives** for financial realism, and **continual-learning regularizers** plus **trust-region updates** for stability.  
@@ -981,26 +1121,31 @@ We study **emerging market structures** through **multi-agent reinforcement lear
 **Keywords:** MARL, Dec-POMDP, market microstructure, acquisitions, coalition formation, risk-sensitive RL, governance, auditability
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-emerging_intelligence_marl-v01/EMERGING_INTELLIGENT_STRUCTURES_MULTI_AGENT_REINFORCEMENT_LEARNING.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-emerging_intelligence_marl-v01/EMERGING_INTELLIGENT_STRUCTURES_MULTI_AGENT_REINFORCEMENT_LEARNING.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Emerging Intelligent Structures in Finance — Multi-Agent Reinforcement Learning* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-emerging_intelligence_marl-v01
 
-BibTeX  
-@article{reynoso_emerging_intelligent_structures_marl_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Emerging Intelligent Structures in Finance — Multi-Agent Reinforcement Learning},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-emerging_intelligence_marl-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_emerging_intelligent_structures_marl_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Emerging Intelligent Structures in Finance — Multi-Agent Reinforcement Learning},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-emerging_intelligence_marl-v01}
 }
+```
+
+---
 
 ## 35) From Neuroplasticity to Dynamic Credit Ratings
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-neuroplasticity_credit_ratings_models-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-neuroplasticity_credit_ratings_models-v01)
 
 ### Abstract
 Credit risk assessment requires both **responsiveness** to new information and **continuity** with established knowledge. This paper proposes a **neuroplastic architecture** for adaptive credit ratings, inspired by biological learning and implemented via **Elastic Weight Consolidation (EWC)**. Using **Fisher-Information–derived parameter memory**, models retain critical knowledge from prior regimes while adapting to structural shifts in **leverage, liquidity, and profitability**.  
@@ -1010,26 +1155,31 @@ We outline a forward agenda that blends **reasoning models**, **neuro-symbolic h
 **Keywords:** credit ratings, Elastic Weight Consolidation, Fisher Information, neuroplasticity, regime shift detection, agentic systems, governance, MCP
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-neuroplasticity_credit_ratings_models-v01/FROM_NEUROPLASTICITY_TO_DYNAMIC_CREDIT_RATINGS.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-neuroplasticity_credit_ratings_models-v01/FROM_NEUROPLASTICITY_TO_DYNAMIC_CREDIT_RATINGS.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *From Neuroplasticity to Dynamic Credit Ratings* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-neuroplasticity_credit_ratings_models-v01
 
-BibTeX  
-@article{reynoso_neuroplasticity_dynamic_credit_ratings_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {From Neuroplasticity to Dynamic Credit Ratings},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-neuroplasticity_credit_ratings_models-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_neuroplasticity_dynamic_credit_ratings_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {From Neuroplasticity to Dynamic Credit Ratings},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-neuroplasticity_credit_ratings_models-v01}
 }
+```
+
+---
 
 ## 36) Letters from the Quantum World — Connectivity-Driven Decision Intelligence
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-letters_from_quantum_world-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-letters_from_quantum_world-v01)
 
 ### Abstract
 This paper presents a **quantum-inspired framework** for uncovering hidden structure in **financial** and **reasoning** systems via **connectivity-aware clustering**. Unlike geometric or covariance-based methods, clustering is modeled as **coherent amplitude evolution** in a shared **Hilbert space**: each entity (e.g., a company in an investment universe or a reasoning molecule in a knowledge base) is encoded as a **quantum state** whose **amplitude** and **phase** capture relevance and relational context. Through **unitary evolution** and **interference**, latent communities emerge that reflect **true informational connectivity**.  
@@ -1039,26 +1189,31 @@ Two executive memoranda demonstrate versatility: a **BlackRock Investment Commit
 **Keywords:** connectivity-aware clustering, Hilbert space, amplitude/phase encoding, ZZ coupling, quantum random walk, decision intelligence, auditability
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-letters_from_quantum_world-v01/MESSAGE_FOR_MCKINSEY_AND_BLACKROCK_FROM_THE_QUANTUM_WORLD.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-letters_from_quantum_world-v01/MESSAGE_FOR_MCKINSEY_AND_BLACKROCK_FROM_THE_QUANTUM_WORLD.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Letters from the Quantum World — Connectivity-Driven Decision Intelligence* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-letters_from_quantum_world-v01
 
-BibTeX  
-@article{reynoso_letters_from_quantum_world_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Letters from the Quantum World — Connectivity-Driven Decision Intelligence},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-letters_from_quantum_world-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_letters_from_quantum_world_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Letters from the Quantum World — Connectivity-Driven Decision Intelligence},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-letters_from_quantum_world-v01}
 }
+```
+
+---
 
 ## 37) Tunneling and Currency Crises — A Physics-Inspired Framework
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-tunneling_financial_collapses-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-tunneling_financial_collapses-v01)
 
 ### Abstract
 This paper models **abrupt currency crises** as **tunneling events** in a **financial potential landscape**, linking heterogeneous-agent behavior to macro instability through an **operator formalism** analogous to quantum mechanics. Rather than metaphor, **metastability, coordination, and uncertainty** become **measurable structural features**. The open-system representation defines a **geometry of stability**: **barrier width/height** (policy & liquidity constraints), **uncertainty** (γ), and **coordination strength** (λ), yielding **falsifiable diagnostics** for policy and risk once calibrated and governed.  
@@ -1067,26 +1222,31 @@ This paper models **abrupt currency crises** as **tunneling events** in a **fina
 **Keywords:** currency crises, tunneling, potential landscape, metastability, coordination, target zones, derivatives risk, operator formalism
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-tunneling_financial_collapses-v01/TUNNELING_AND_CURRENCY_CRISIS.1.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-tunneling_financial_collapses-v01/TUNNELING_AND_CURRENCY_CRISIS.1.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Tunneling and Currency Crises — A Physics-Inspired Framework* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-tunneling_financial_collapses-v01
 
-BibTeX  
-@article{reynoso_tunneling_currency_crises_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Tunneling and Currency Crises — A Physics-Inspired Framework},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-tunneling_financial_collapses-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_tunneling_currency_crises_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Tunneling and Currency Crises — A Physics-Inspired Framework},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-tunneling_financial_collapses-v01}
 }
+```
+
+---
 
 ## 38) Agentic Crisis Management via Adaptive Porosity
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/paper-molecular_porosity_agentic_models-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/paper-molecular_porosity_agentic_models-v01)
 
 ### Abstract
 Modern multi-agent systems often fail under crisis not from ignorance but from **communication overload**, which dissolves coordination. This paper introduces **adaptive porosity**—a control-theoretic mechanism that **regulates information flow** among agents via **dynamic permeability coefficients** governed by a **PID controller**. Communication is treated as a **thermodynamic process**, maintaining system entropy **H(t)** near a target **H\*** to prevent cognitive flooding while preserving flexibility.  
@@ -1095,26 +1255,31 @@ We evaluate the concept with a “**reality-show**” simulation, **Don’t Pani
 **Keywords:** adaptive porosity, multi-agent systems, PID control, entropy regulation, crisis management, organizational coherence, thermodynamic communication
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/paper-molecular_porosity_agentic_models-v01/REVISED_AGENTIC_CRISIS_MANAGEMENT_AGENTIC_POROSITY.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/paper-molecular_porosity_agentic_models-v01/REVISED_AGENTIC_CRISIS_MANAGEMENT_AGENTIC_POROSITY.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Agentic Crisis Management via Adaptive Porosity* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/paper-molecular_porosity_agentic_models-v01
 
-BibTeX  
-@article{reynoso_agentic_crisis_management_adaptive_porosity_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Agentic Crisis Management via Adaptive Porosity},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/paper-molecular_porosity_agentic_models-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_agentic_crisis_management_adaptive_porosity_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Agentic Crisis Management via Adaptive Porosity},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/paper-molecular_porosity_agentic_models-v01}
 }
+```
+
+---
 
 ## 39) Sovereign CDS and Quantum Tunneling — A Physics-Inspired Crisis Framework
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-tunneling_cds_sovereigns-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-tunneling_cds_sovereigns-v01)
 
 ### Abstract
 This paper develops a **physics-inspired framework** in which **abrupt currency and sovereign-risk crises** are modeled as **tunneling events** in a **financial potential landscape**. Heterogeneous-agent behavior is linked to macro-level instability through an **operator formalism** analogous to quantum mechanics. The open-system equation renders **metastability, coordination, and uncertainty** as **measurable structural features** rather than metaphors.  
@@ -1124,28 +1289,31 @@ We provide a rigorous map from microfoundations to a geometry of stability defin
 **Keywords:** sovereign CDS, currency crises, tunneling, potential landscape, metastability, coordination, derivatives valuation, operator formalism
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-tunneling_cds_sovereigns-v01/SOVEREIGN_CDS_AND_QUANTUM_TUNNELING.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-tunneling_cds_sovereigns-v01/SOVEREIGN_CDS_AND_QUANTUM_TUNNELING.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Sovereign CDS and Quantum Tunneling — A Physics-Inspired Crisis Framework* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-tunneling_cds_sovereigns-v01
 
-BibTeX  
-@article{reynoso_sovereign_cds_quantum_tunneling_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Sovereign CDS and Quantum Tunneling — A Physics-Inspired Crisis Framework},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-tunneling_cds_sovereigns-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_sovereign_cds_quantum_tunneling_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Sovereign CDS and Quantum Tunneling — A Physics-Inspired Crisis Framework},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-tunneling_cds_sovereigns-v01}
 }
+```
 
-
+---
 
 ## 40) From Probability to Geometry — A Lecture on the Tunneling Model of Financial Instability
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-geometry_of_risk_speech-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-geometry_of_risk_speech-v01)
 
 ### Abstract
 This lecture introduces a **tunneling model** as a structural paradigm for financial instability, shifting the lens from **probability** to **geometry**. Rather than treating markets as random diffusions where crises are rare accidents, the system is viewed as a **landscape** with valleys of stability and ridges of danger. Crises become **phase transitions**—“tunneling” through a weakening barrier without a large external shock—whose likelihood depends on the **barrier’s geometry** (height, width, curvature) rather than noise alone.  
@@ -1154,26 +1322,31 @@ An **effective potential** \(U_{\mathrm{eff}}\) formalizes the landscape as the 
 **Keywords:** tunneling model, financial landscape, effective potential, policy capacity, market liquidity, reflexive coordination, phase transitions, crisis geometry
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-geometry_of_risk_speech-v01/FROM_PROBABILITY_TO_GEOMETRY_A_SPEECH.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-geometry_of_risk_speech-v01/FROM_PROBABILITY_TO_GEOMETRY_A_SPEECH.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *From Probability to Geometry — A Lecture on the Tunneling Model of Financial Instability* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-geometry_of_risk_speech-v01
 
-BibTeX  
-@article{reynoso_probability_to_geometry_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {From Probability to Geometry — A Lecture on the Tunneling Model of Financial Instability},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-geometry_of_risk_speech-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_probability_to_geometry_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {From Probability to Geometry — A Lecture on the Tunneling Model of Financial Instability},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-geometry_of_risk_speech-v01}
 }
+```
+
+---
 
 ## 41) Quantum Geometry & Diversification — An Educational Bridge for Physicists in Finance
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers_geometry_and_diversification-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers_geometry_and_diversification-v01)
 
 ### Abstract
 Physicists entering finance often stand between the **elegance of models** and the **pragmatics of investment committees**. This paper serves as a **pedagogical bridge**, translating two paradigms of portfolio diversification—**classical clustering** and **quantum Laplacian dynamics**—into a **common mathematical and conceptual language**. The focus is structural and interpretive, not just numerical: how **geometry becomes risk** and how **amplitude becomes conviction**. The narrative moves deliberately from **eigenvectors and Hilbert spaces** to **sectors, allocations, and boardroom discussions**, training technically proficient readers to **think, speak, and argue like financial professionals** without abandoning mathematical rigor.
@@ -1181,26 +1354,31 @@ Physicists entering finance often stand between the **elegance of models** and t
 **Keywords:** diversification, quantum Laplacian dynamics, clustering, Hilbert spaces, eigenvectors, portfolio construction, pedagogy
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers_geometry_and_diversification-v01/QUANTUM.GEOMETRY.AND.DIVERSIFICATION.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers_geometry_and_diversification-v01/QUANTUM.GEOMETRY.AND.DIVERSIFICATION.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Quantum Geometry & Diversification — An Educational Bridge for Physicists in Finance* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers_geometry_and_diversification-v01
 
-BibTeX  
-@article{reynoso_quantum_geometry_diversification_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Quantum Geometry \& Diversification — An Educational Bridge for Physicists in Finance},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers_geometry_and_diversification-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_quantum_geometry_diversification_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Quantum Geometry \& Diversification — An Educational Bridge for Physicists in Finance},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers_geometry_and_diversification-v01}
 }
+```
+
+---
 
 ## 42) Memorandum — Quantum CAPM (Q-CAPM) for Practitioners
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/paper-memorandum_qcapm-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/paper-memorandum_qcapm-v01)
 
 ### Abstract
 This memorandum introduces the **Quantum Capital Asset Pricing Model (Q-CAPM)** as a geometric, practitioner-friendly extension of classical CAPM. The market is modeled as a **dynamic network** where portfolios carry both **allocation weights** and an **informational phase**, capturing how positions interact coherently with the rest of the system. Risk, return, and diversification are rendered as features of a **financial landscape**:  
@@ -1213,26 +1391,31 @@ A **Quantum Random Walk (QRW)** provides dynamic discovery: from any starting al
 **Keywords:** Q-CAPM, geometric finance, curvature risk, QRW, diversification, portfolio optimization, quantum computing
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/paper-memorandum_qcapm-v01/MEMORANDUM_FOR_Q_CAPM_COMMITTEE.1.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/paper-memorandum_qcapm-v01/MEMORANDUM_FOR_Q_CAPM_COMMITTEE.1.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Memorandum — Quantum CAPM (Q-CAPM) for Practitioners* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/paper-memorandum_qcapm-v01
 
-BibTeX  
-@article{reynoso_qcapm_memorandum_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Memorandum — Quantum CAPM (Q\textendash CAPM) for Practitioners},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/paper-memorandum_qcapm-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_qcapm_memorandum_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Memorandum — Quantum CAPM (Q\textendash CAPM) for Practitioners},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/paper-memorandum_qcapm-v01}
 }
+```
+
+---
 
 ## 43) Evolutionary Reasoning Molecules — From Optimization to Survival
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-evolutionary_reasoning_molecules-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-evolutionary_reasoning_molecules-v01)
 
 ### Abstract
 This paper reframes financial intelligence through an **evolutionary** rather than **optimization** lens. Where optimization reflects a Newtonian worldview—reductionist, deterministic, equilibrium-seeking—**evolution** embraces feedback, complexity, and **emergence**. The goal is not to compute a single best outcome, but to **model the space of viable outcomes** that remain coherent under perturbation.  
@@ -1241,26 +1424,31 @@ Implications for finance are immediate. **Portfolio management** becomes a study
 **Keywords:** evolutionary geometry, reasoning molecules, fitness-constraint design, adaptive disequilibrium, robustness, complexity finance, governance
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-evolutionary_reasoning_molecules-v01/EVOLUTIONARY_REASONING_MOLECULES.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-evolutionary_reasoning_molecules-v01/EVOLUTIONARY_REASONING_MOLECULES.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Evolutionary Reasoning Molecules — From Optimization to Survival* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-evolutionary_reasoning_molecules-v01
 
-BibTeX  
-@article{reynoso_evolutionary_reasoning_molecules_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Evolutionary Reasoning Molecules — From Optimization to Survival},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-evolutionary_reasoning_molecules-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_evolutionary_reasoning_molecules_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Evolutionary Reasoning Molecules — From Optimization to Survival},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-evolutionary_reasoning_molecules-v01}
 }
+```
+
+---
 
 ## 44) What Happens When Corporate Finance Goes Quantum — A Five-Movement Lecture
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-corporate_finance_goes_quantum-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-corporate_finance_goes_quantum-v01)
 
 ### Abstract
 This lecture traces a five-movement journey from the **mechanical clarity** of the classical firm to the **fluid geometry** of quantum reasoning in corporate finance. It shows how **superposition, interference, and coherence** illuminate **liquidity management**, **decision systems**, and **governance**. Rather than treating uncertainty as an obstacle, the framework embraces it as the medium through which **intelligence, ethics, and creativity** emerge. The result is a shift from clockwork metaphors to a **resonant field** of probabilities, trust, and adaptation—where financial control is designed to **harmonize** exploration and constraint.
@@ -1268,26 +1456,31 @@ This lecture traces a five-movement journey from the **mechanical clarity** of t
 **Keywords:** quantum reasoning, superposition, interference, coherence, liquidity management, governance, decision systems, corporate finance
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-corporate_finance_goes_quantum-v01/WHAT_HAPPENS_WHEN_CORPORATEN_FINANCE_GOES_QUANTUM.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-corporate_finance_goes_quantum-v01/WHAT_HAPPENS_WHEN_CORPORATEN_FINANCE_GOES_QUANTUM.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *What Happens When Corporate Finance Goes Quantum — A Five-Movement Lecture* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-corporate_finance_goes_quantum-v01
 
-BibTeX  
-@article{reynoso_corporate_finance_goes_quantum_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {What Happens When Corporate Finance Goes Quantum — A Five-Movement Lecture},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-corporate_finance_goes_quantum-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_corporate_finance_goes_quantum_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {What Happens When Corporate Finance Goes Quantum — A Five-Movement Lecture},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-corporate_finance_goes_quantum-v01}
 }
+```
+
+---
 
 ## 45) Quantum Regulation — Coherence-Preserving Governance in Entangled Financial Systems
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-quantum_regulation_governance-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-quantum_regulation_governance-v01)
 
 ### Abstract
 This paper develops a mathematical framework for **quantum regulation**—the design and analysis of governance in systems where agents, markets, and information interact via **entangled states** rather than classical separable configurations. We formalize the distinction between **coupling** (a Hamiltonian property) and **entanglement** (a state property), and model regulatory intervention as **measurement and modulation of coherence** in a financial **Hilbert space**. Using **operator theory**, we derive conditions for **optimal regulation**, analyze **coherence loss** under classical supervision, and show that equilibrium in quantum-governed markets emerges as a **superposition of correlated states** minimizing systemic energy. The result is a theoretical foundation for **adaptive, coherence-preserving oversight** of complex financial networks.
@@ -1295,27 +1488,31 @@ This paper develops a mathematical framework for **quantum regulation**—the de
 **Keywords:** quantum regulation, entanglement, coherence, Hamiltonian coupling, operator theory, financial Hilbert space, systemic energy, market governance
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-quantum_regulation_governance-v01/QUANTUM_REGULATION.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-quantum_regulation_governance-v01/QUANTUM_REGULATION.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Quantum Regulation — Coherence-Preserving Governance in Entangled Financial Systems* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-quantum_regulation_governance-v01
 
-BibTeX  
-@article{reynoso_quantum_regulation_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Quantum Regulation — Coherence-Preserving Governance in Entangled Financial Systems},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-quantum_regulation_governance-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_quantum_regulation_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Quantum Regulation — Coherence-Preserving Governance in Entangled Financial Systems},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-quantum_regulation_governance-v01}
+}
+```
+
+---
 
 ## 46) Emerging Intelligence in Financial Models
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-emerging_intelligence_in_finance-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-emerging_intelligence_in_finance-v01)
 
 ### Abstract
 This paper develops a mathematical and conceptual framework that treats financial systems as **self-organizing, coherence-seeking networks** rather than externally governed agents. Drawing on **synergetics**, **information geometry**, and **quantum coherence**, we reinterpret core phenomena—**volatility, liquidity, regulation**—as expressions of **phase alignment**, **entropy flow**, and **structural feedback**.  
@@ -1325,27 +1522,31 @@ The central thesis is that **intelligence in finance is emergent**—networks le
 **Keywords:** emergence, coherence, synergetics, information geometry, quantum coherence, autonomy function, financial regulation, self-organization
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-emerging_intelligence_in_finance-v01/EMERGING_INTELLIGENCE_IN_FINANCIAL_MODELS.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-emerging_intelligence_in_finance-v01/EMERGING_INTELLIGENCE_IN_FINANCIAL_MODELS.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Emerging Intelligence in Financial Models* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-emerging_intelligence_in_finance-v01
 
-BibTeX  
-@article{reynoso_emerging_intelligence_financial_models_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Emerging Intelligence in Financial Models},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-emerging_intelligence_in_finance-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_emerging_intelligence_financial_models_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Emerging Intelligence in Financial Models},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-emerging_intelligence_in_finance-v01}
+}
+```
+
+---
 
 ## 47) Mini-Book — How Nature Thinks About Nature
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/paper-physics_chemistry_biology_ai-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/paper-physics_chemistry_biology_ai-v01)
 
 ### Abstract
 For most of history we looked **outward**—to stars, atoms, and the mathematics of life. This mini-book turns **inward**, tracing how the grand laws of **physics, chemistry, and biology** quietly shape modern **artificial intelligence**. Written for a broad audience—**no equations required**—it frames AI as the next chapter in nature’s experiment: **matter becoming mindful**.  
@@ -1354,27 +1555,31 @@ We begin with **physics**, where every computation has an **energy cost** and ev
 **Keywords:** thermodynamics of computation, learning as reaction, adaptation, emergence, information, energy, biology-inspired AI, scientific foundations of AI
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/paper-physics_chemistry_biology_ai-v01/MINI.BOOK._.HOW.NATURE.THINKS.ABOUT.NATURE.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/paper-physics_chemistry_biology_ai-v01/MINI.BOOK._.HOW.NATURE.THINKS.ABOUT.NATURE.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Mini-Book — How Nature Thinks About Nature* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/paper-physics_chemistry_biology_ai-v01
 
-BibTeX  
-@article{reynoso_how_nature_thinks_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Mini\textendash Book — How Nature Thinks About Nature},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/paper-physics_chemistry_biology_ai-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_how_nature_thinks_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Mini\textendash Book — How Nature Thinks About Nature},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/paper-physics_chemistry_biology_ai-v01}
+}
+```
+
+---
 
 ## 48) Market Regime Discovery Using Quantum RBS
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-geometry_algo_trading-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-geometry_algo_trading-v01)
 
 ### Abstract
 
@@ -1388,30 +1593,34 @@ This work is not about quantum computing, but about **quantum thinking**—about
 
 **Keywords:** quantum geometry, market regimes, information manifolds, curvature, entropy, topological flow, algorithmic trading, quantum dashboard, geometric finance
 
-### Download PDF:
-https://github.com/alexdibol/papers/releases/download/papers-geometry_algo_trading-v01/MARKET_REGIME_DISCOVERY_USING_QUANTUM_RBS.pdf
+### Download
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-geometry_algo_trading-v01/MARKET_REGIME_DISCOVERY_USING_QUANTUM_RBS.pdf)  
 
 ### How to Cite
-
-**APA**
-
+**APA**  
 Reynoso, A. (2025). *Market Regime Discovery Using Quantum RBS* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-geometry_algo_trading-v01
+
+* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-geometry_algo_trading-v01
 
 **BibTeX**
 
+```bibtex
 @article{reynoso_market_regime_quantum_2025_v01,
-    author = {Alejandro Reynoso},
-    title = {Market Regime Discovery Using Quantum RBS},
-    year = {2025},
-    version = {v01},
-    publisher = {GitHub},
-    url = {https://github.com/alexdibol/papers/releases/tag/papers-geometry_algo_trading-v01}
+  author    = {Alejandro Reynoso},
+  title     = {Market Regime Discovery Using Quantum RBS},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-geometry_algo_trading-v01}
 }
+```
+
+---
 
 ## 49) When Markets Speak Geometry — A Dialogue with a Quantum Trading Terminal
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-markets_speak_geometry-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-markets_speak_geometry-v01)
 
 ### Abstract
 This paper presents an edited **live dialogue** between **Marcus Lin** (Chief Strategist, Horizon Capital) and the firm’s **Quantum Trading Terminal (Q-Terminal)**—a reasoning engine that models markets using **geometric and topological** principles. The discussion centers on a potential **systemic shift in tech**, specifically an initially **bullish AAPL** position. While classical models (**LSTM, HMM**) signaled continuation, Q-Terminal flagged **emergent instability** via **information geometry** metrics—**Fisher–Rao curvature** \((\kappa)\) and **entropy**—arguing that high consensus and synchronized momentum had created a **manifold ridge**: a **metastable state** prone to **tunneling** into a lower-energy basin. Classical tools, tied to Euclidean independence and time-step transitions, appeared **blind to structural deformation**.  
@@ -1420,26 +1629,31 @@ Acting on the geometric diagnosis, Marcus **overrode** the classical signals: cu
 **Keywords:** information geometry, Fisher–Rao curvature, entropy, tunneling, Hamiltonian energy, AAPL, systemic shift, geometric risk
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-markets_speak_geometry-v01/WHEN.MARKETS.SPEAK.GEOMETRY.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-markets_speak_geometry-v01/WHEN.MARKETS.SPEAK.GEOMETRY.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *When Markets Speak Geometry — A Dialogue with a Quantum Trading Terminal* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-markets_speak_geometry-v01
 
-BibTeX  
-@article{reynoso_when_markets_speak_geometry_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {When Markets Speak Geometry — A Dialogue with a Quantum Trading Terminal},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-markets_speak_geometry-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_when_markets_speak_geometry_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {When Markets Speak Geometry — A Dialogue with a Quantum Trading Terminal},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-markets_speak_geometry-v01}
 }
+```
+
+---
 
 ## 50) Mathematical Foundations of the QRBS Trading Model
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-geometric_algo_trading-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-geometric_algo_trading-v01)
 
 ### Abstract
 This paper develops a **mathematically rigorous** framework that models financial markets as **evolving informational manifolds**, bridging classical probabilistic finance with **quantum-geometric reasoning**. Using **information geometry**, **curvature tensors**, **entropy flows**, and **manifold dynamics**, the work encodes market information into a **Quantum Restricted Boltzmann System (QRBS)** that learns directly from data.  
@@ -1453,28 +1667,31 @@ The result moves the “**Quantum Hedge Fund**” concept from **metaphor to mec
 **Keywords:** information geometry, curvature, entropy flow, manifold dynamics, QRBS, quantum-inspired finance, geometric trading models
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-geometric_algo_trading-v01/MATHEMATICAL_FOUNDATIONS_OF_THE_QRBS_TRADING_MODEL.2.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-geometric_algo_trading-v01/MATHEMATICAL_FOUNDATIONS_OF_THE_QRBS_TRADING_MODEL.2.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Mathematical Foundations of the QRBS Trading Model* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-geometric_algo_trading-v01
 
-BibTeX  
-@article{reynoso_qrbs_trading_foundations_2025_v01,  
-  author  = {Alejandro Reynoso},  
-  title   = {Mathematical Foundations of the QRBS Trading Model},  
-  year    = {2025},  
-  version = {v01},  
-  publisher = {GitHub},  
-  url     = {https://github.com/alexdibol/papers/releases/tag/papers-geometric_algo_trading-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_qrbs_trading_foundations_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Mathematical Foundations of the QRBS Trading Model},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-geometric_algo_trading-v01}
 }
+```
 
-
+---
 
 ## 51) Diffusion Models for Corporate Benchmarking
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-diffusion_vs_transformers-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-diffusion_vs_transformers-v01)
 
 ### Abstract
 This paper presents a **theory-first decision framework** for generating **synthetic company financials** from profile prompts (industry, size, growth, leverage, geography). Instead of funding a bake-off between **autoregressive transformers** and **diffusion models**, we argue—on mathematical and governance grounds—for **projected conditional diffusion**. The case rests on four structural fit criteria:  
@@ -1487,27 +1704,31 @@ We specify **cFDM—Conditional Financial Diffusion**: an **MLP-Mixer/FiLM** den
 **Keywords:** projected diffusion, accounting manifold, financial statement synthesis, classifier-free guidance, copula structure, model risk governance
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-diffusion_vs_transformers-v01/DIFFUSION_MODELS_FOR_CORPORATE_BENCHMARKING.2.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-diffusion_vs_transformers-v01/DIFFUSION_MODELS_FOR_CORPORATE_BENCHMARKING.2.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Diffusion Models for Corporate Benchmarking* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-diffusion_vs_transformers-v01
 
-BibTeX  
-@article{reynoso_diffusion_models_corporate_benchmarking_2025_v01,  
-  author    = {Alejandro Reynoso},  
-  title     = {Diffusion Models for Corporate Benchmarking},  
-  year      = {2025},  
-  version   = {v01},  
-  publisher = {GitHub},  
-  url       = {https://github.com/alexdibol/papers/releases/tag/papers-diffusion_vs_transformers-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_diffusion_models_corporate_benchmarking_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Diffusion Models for Corporate Benchmarking},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-diffusion_vs_transformers-v01}
+}
+```
+
+---
 
 ## 52) When the World Bends — Go Quantum (A Public-Lecture Guide)
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-lecture_go_quantum-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-lecture_go_quantum-v01)
 
 ### Abstract
 This article presents a **clear, public-lecture narrative** for a **hybrid clustering pipeline** in fund design: **compress first** with a learned, noise-aware map; then apply a **quantum-inspired similarity** **only when the data’s shape bends** (loops, cycles, non-Euclidean structure). Using **city-and-music metaphors**—rather than heavy math—we explain why ordinary distance tools fail on curved structure, how careful **compression preserves the story** while removing clutter, and when a **“quantum lens”** (overlap-based similarity rather than raw distance) **earns its keep**. The guide shows how to decide **before** spending compute, how to **read curvature signals**, and how to turn shape into **cleaner sleeves, truer diversification, and disciplined deployment**. The rule of thumb: **if the world is curved, compress first and go quantum; if it’s flat, keep it simple.**
@@ -1515,27 +1736,31 @@ This article presents a **clear, public-lecture narrative** for a **hybrid clust
 **Keywords:** clustering, dimensionality reduction, quantum-inspired similarity, topology/loops, diversification sleeves, practical heuristics
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-lecture_go_quantum-v01/WHEN_THE_WORLD_BENDS__GO_QUANTUM.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-lecture_go_quantum-v01/WHEN_THE_WORLD_BENDS__GO_QUANTUM.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *When the World Bends — Go Quantum (A Public-Lecture Guide)* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-lecture_go_quantum-v01
 
-BibTeX  
-@article{reynoso_world_bends_go_quantum_2025_v01,  
-  author    = {Alejandro Reynoso},  
-  title     = {When the World Bends — Go Quantum (A Public\textendash Lecture Guide)},  
-  year      = {2025},  
-  version   = {v01},  
-  publisher = {GitHub},  
-  url       = {https://github.com/alexdibol/papers/releases/tag/papers-lecture_go_quantum-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_world_bends_go_quantum_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {When the World Bends — Go Quantum (A Public\textendash Lecture Guide)},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-lecture_go_quantum-v01}
 }
+```
 
+---
 
-## 52) Hybrid VAE + Quantum-Inspired Company Clustering
+## 53) Hybrid VAE + Quantum-Inspired Company Clustering
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-quantum_decompression_vae_latents-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-quantum_decompression_vae_latents-v01)
 
 ### Abstract
 We develop and evaluate a **two-stage clustering pipeline** for fund design and portfolio diversification: (1) compress **50→10D** with a **Variational Autoencoder (VAE)**; (2) **lift** the latents into **8×8 density matrices** and cluster using **quantum information geometry** (fidelity/Bures). On **Gaussian-mixture benchmarks**, the quantum variants **underperform** (raw 50D k-means **ARI ≈ 0.43** vs. VAE→Quantum **ARI ≈ 0.05**), diagnosing that the data are **flat/transitive** and do **not** require curved analysis.  
@@ -1544,27 +1769,31 @@ We then propose a **curvature theory** with necessary and sufficient conditions 
 **Keywords:** VAE, density matrices, fidelity, Bures metric, curvature diagnostics, quasi-isometry, spectral gap, diversification clustering
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-quantum_decompression_vae_latents-v01/HYBRYD_VAE_AND_QUANTUM_INSPIRED_COMPANY_CLUSTERING.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-quantum_decompression_vae_latents-v01/HYBRYD_VAE_AND_QUANTUM_INSPIRED_COMPANY_CLUSTERING.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Hybrid VAE + Quantum-Inspired Company Clustering* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-quantum_decompression_vae_latents-v01
 
-BibTeX  
-@article{reynoso_hybrid_vae_quantum_clustering_2025_v01,  
-  author    = {Alejandro Reynoso},  
-  title     = {Hybrid VAE + Quantum\textendash Inspired Company Clustering},  
-  year      = {2025},  
-  version   = {v01},  
-  publisher = {GitHub},  
-  url       = {https://github.com/alexdibol/papers/releases/tag/papers-quantum_decompression_vae_latents-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_hybrid_vae_quantum_clustering_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Hybrid VAE + Quantum\textendash Inspired Company Clustering},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-quantum_decompression_vae_latents-v01}
+}
+```
+
+---
 
 ## 54) Many Ways of Trading — One Single Framework
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-interview_are_markets_relativistic-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-interview_are_markets_relativistic-v01)
 
 ### Abstract
 This paper presents a practical **geometry of price dynamics** that reconciles two views of markets: **efficient in the large** (days–quarters) and **imperfect in the small** (seconds–microseconds). We model short-horizon trading as navigation over a **market landscape** estimated from observable microstructure data—spreads, depths, imbalance, resiliency, queue metrics, per-link latencies, and fees. Core geometric objects encode operational realities: a **metric** (cost to move in given directions), **cones** (what’s reachable given latencies and opportunity half-life), a **connection** (directional memory of how the best price was reached), and **curvature/torsion** (systematic residuals from tiny round-trips or order of micro-steps).  
@@ -1573,26 +1802,31 @@ The framework explains when a visible “arb” is a **mirage** (outside your co
 **Keywords:** market microstructure, execution routing, information geometry, latency cones, curvature, torsion, geodesics, auditability
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-interview_are_markets_relativistic-v01/MANY_WAYS_OF_TRADING_ONE_SINGLE_FRAMEWORK.1.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-interview_are_markets_relativistic-v01/MANY_WAYS_OF_TRADING_ONE_SINGLE_FRAMEWORK.1.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Many Ways of Trading — One Single Framework* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-interview_are_markets_relativistic-v01
 
-BibTeX  
-@article{reynoso_many_ways_trading_one_framework_2025_v01,  
-  author    = {Alejandro Reynoso},  
-  title     = {Many Ways of Trading — One Single Framework},  
-  year      = {2025},  
-  version   = {v01},  
-  publisher = {GitHub},  
-  url       = {https://github.com/alexdibol/papers/releases/tag/papers-interview_are_markets_relativistic-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_many_ways_trading_one_framework_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Many Ways of Trading — One Single Framework},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-interview_are_markets_relativistic-v01}
 }
+```
+
+---
 
 ## 55) Is High-Frequency Trading Relativistic? — A Unified Geometric Theory of Price Formation
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-unified_geometry_pruce_dynamics-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-unified_geometry_pruce_dynamics-v01)
 
 ### Abstract
 We present a **relativity-inspired, market-native geometric theory of price formation (GTPF)** that unifies **low-, medium-, and high-frequency** regimes within a single **data-derived state manifold**. Geometry is inferred from standard microstructure observables (**spread, depth, imbalance, resiliency, queue state, cross-venue latencies/fees**). A **metric** encodes local cost/variance; a **connection** captures path-dependence; **curvature** measures loop residuals; **torsion** records order-of-operations asymmetry; and a **gauge one-form** accounts for fees, rebates, and inventory carry. A single **action functional** yields dynamics with frequency-specific limits: **flat (LF)**, **causal with cones (MF)**, and **curved/torsional (HFT)**. Imposing finance constraints (**no-arbitrage, no price manipulation, long-horizon efficiency**) selects an admissible subclass of geometries. We provide practical estimators, a **volatility decomposition** where short-horizon variance is geometric, and **geodesic routing** with cone/curvature controls. The framework reconciles global efficiency with **exploitable short-run microstructure features** and yields an **implied-geometry catalog** that classifies market states directly from data.
@@ -1600,26 +1834,31 @@ We present a **relativity-inspired, market-native geometric theory of price form
 **Keywords:** market microstructure, information geometry, latency cones, curvature, torsion, gauge forms, geodesic execution, no-manipulation
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-unified_geometry_pruce_dynamics-v01/IS_HIGH_FREQUENCY_TRADING_RELATIVISTIC_NEW.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-unified_geometry_pruce_dynamics-v01/IS_HIGH_FREQUENCY_TRADING_RELATIVISTIC_NEW.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Is High-Frequency Trading Relativistic? — A Unified Geometric Theory of Price Formation* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-unified_geometry_pruce_dynamics-v01
 
-BibTeX  
-@article{reynoso_hft_relativistic_gtpf_2025_v01,  
-  author    = {Alejandro Reynoso},  
-  title     = {Is High\textendash Frequency Trading Relativistic? — A Unified Geometric Theory of Price Formation},  
-  year      = {2025},  
-  version   = {v01},  
-  publisher = {GitHub},  
-  url       = {https://github.com/alexdibol/papers/releases/tag/papers-unified_geometry_pruce_dynamics-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_hft_relativistic_gtpf_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Is High\textendash Frequency Trading Relativistic? — A Unified Geometric Theory of Price Formation},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-unified_geometry_pruce_dynamics-v01}
 }
+```
+
+---
 
 ## 56) Ten Training Experiments for AI in Finance — A Minimalist, Governance-Native Playbook
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-ten_experiments_training_ai_finance-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-ten_experiments_training_ai_finance-v01)
 
 ### Abstract
 This volume presents **ten tightly engineered experiments** that turn **minimalist training principles** into executable practice for **financial AI**. Each notebook implements core learning mechanisms from first principles—**gradients, memory, contrastive geometry, ensembles, optimization**—while embedding **governance** inside the loop (**calibration, audit logs, differential privacy, circuit breakers**). Contributions: **(i)** a finance-first framing that links objectives to **decision-relevant risk measures**; **(ii)** a **governance-native toolkit** for auditable, reproducible workflows; **(iii)** compact, dependency-light implementations designed for constrained compute and regulated environments.  
@@ -1629,26 +1868,31 @@ Across studies, **uncertainty, shift, and risk are first-class**: contrastive ob
 **Keywords:** minimalist training, governance-native ML, calibration, differential privacy, regime memory, contrastive objectives, robustness, financial AI
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-ten_experiments_training_ai_finance-v01/TEN_TRAINING_EXPERIMENTS_AI_FINANCE.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-ten_experiments_training_ai_finance-v01/TEN_TRAINING_EXPERIMENTS_AI_FINANCE.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Ten Training Experiments for AI in Finance — A Minimalist, Governance-Native Playbook* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-ten_experiments_training_ai_finance-v01
 
-BibTeX  
-@article{reynoso_ten_training_experiments_finance_2025_v01,  
-  author    = {Alejandro Reynoso},  
-  title     = {Ten Training Experiments for AI in Finance — A Minimalist, Governance\textendash Native Playbook},  
-  year      = {2025},  
-  version   = {v01},  
-  publisher = {GitHub},  
-  url       = {https://github.com/alexdibol/papers/releases/tag/papers-ten_experiments_training_ai_finance-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_ten_training_experiments_finance_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Ten Training Experiments for AI in Finance — A Minimalist, Governance\textendash Native Playbook},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-ten_experiments_training_ai_finance-v01}
 }
+```
+
+---
 
 ## 57) A Step-by-Step Construction of a GRPO-Trained Reasoning Model
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-step_by_step_grpo_reasoninf-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-step_by_step_grpo_reasoninf-v01)
 
 ### Abstract
 This work presents a **minimalist, governance-native reasoning model** for Harvard-style business cases, engineered for **auditability, portability, and operational clarity**. The system follows a **four-step pipeline—READ → PLAN → SOLVE → JUSTIFY** and is trained with **generalized Reinforcement Preference Optimization (gRPO)** against a five-axis rubric: **problem framing, analysis depth, finance soundness, feasibility, and risk/governance**. All artifacts—datasets, rubrics, checkpoints, traces, metrics, and reports—are produced in a **dependency-light stack** with **checksums** for reproducibility.  
@@ -1658,26 +1902,31 @@ The project ships with a **master index**, **cross-references**, **artifact inve
 **Keywords:** gRPO, rubric-aligned training, institutional governance, calibration, uncertainty escalation, auditability, Harvard-style cases, minimal compute
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-step_by_step_grpo_reasoninf-v01/A_STEP_BY_STEP_CONSTRUCTION_OF_A_GRPO_TRAINED_REASONING_MODEL.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-step_by_step_grpo_reasoninf-v01/A_STEP_BY_STEP_CONSTRUCTION_OF_A_GRPO_TRAINED_REASONING_MODEL.pdf)  
 
 ### How to Cite
-APA  
-Reynoso, A. (2025). *A Step-by-Step Construction of a gRPO-Trained Reasoning Model* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-step_by_step_grpo_reasoninf-v01
+**APA**  
+Reynoso, A. (2025). *A Step-by-Step Construction of a GRPO-Trained Reasoning Model* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-step_by_step_grpo_reasoninf-v01
 
-BibTeX  
-@article{reynoso_grpo_step_by_step_2025_v01,  
-  author    = {Alejandro Reynoso},  
-  title     = {A Step{-}by{-}Step Construction of a gRPO{-}Trained Reasoning Model},  
-  year      = {2025},  
-  version   = {v01},  
-  publisher = {GitHub},  
-  url       = {https://github.com/alexdibol/papers/releases/tag/papers-step_by_step_grpo_reasoninf-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_grpo_step_by_step_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {A Step{-}by{-}Step Construction of a GRPO{-}Trained Reasoning Model},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-step_by_step_grpo_reasoninf-v01}
 }
+```
+
+---
 
 ## 58) Architect Your AI Edge — A Leader’s Framework for Capability, Impact, and Orchestration
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/paper-architect_ai_finance-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/paper-architect_ai_finance-v01)
 
 ### Abstract
 What does AI really mean for a business? Not another model logo, but a **management choice** about how you work, where you win, and how you keep control at scale. This paper offers a leader-friendly framework on three pillars.  
@@ -1689,27 +1938,31 @@ For finance and boards, we compress success to a small scorecard: **velocity** (
 **Keywords:** orchestration, capability levels, impact tiers, outcome-based pricing, governance, telemetry, agentic systems, enterprise AI
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/paper-architect_ai_finance-v01/ARCHITECT.YOUR.AI.EDGE.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/paper-architect_ai_finance-v01/ARCHITECT.YOUR.AI.EDGE.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Architect Your AI Edge — A Leader’s Framework for Capability, Impact, and Orchestration* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/paper-architect_ai_finance-v01
 
-BibTeX  
-@article{reynoso_architect_ai_edge_2025_v01,  
-  author    = {Alejandro Reynoso},  
-  title     = {Architect Your AI Edge — A Leader’s Framework for Capability, Impact, and Orchestration},  
-  year      = {2025},  
-  version   = {v01},  
-  publisher = {GitHub},  
-  url       = {https://github.com/alexdibol/papers/releases/tag/paper-architect_ai_finance-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_architect_ai_edge_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Architect Your AI Edge — A Leader’s Framework for Capability, Impact, and Orchestration},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/paper-architect_ai_finance-v01}
+}
+```
+
+---
 
 ## 59) The Memory-Centric Portfolio — A Nested-Learning Architecture for Algorithmic Trading
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-nested_learning_algo_trading-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-nested_learning_algo_trading-v01)
 
 ### Abstract
 This paper proposes a **unified, memory-centric architecture** for algorithmic trading that integrates three complementary styles—**HFT (fast)**, **Technical (medium)**, and **Fundamental (slow)**—under a single constitution of **governed adaptation**. The portfolio is cast as a **society of specialized agents**, each stewarding a **time-typed memory**: fast execution playbooks, regime-sensitive tactical rules, and slow thesis doctrine. A lightweight **governance layer**—a **Reviewer** (daily attribution, micro-nudges, shadow trials) and a **Committee** (adaptive router, breathing risk caps, circuit breakers)—coordinates these memories with explicit decision rights and receipts.  
@@ -1719,27 +1972,31 @@ Contributions: **(i)** a principled mapping from nested learning to **agent char
 **Keywords:** nested learning, time-typed memory, adaptive routing, governance, circuit breakers, attribution, rollback, agentic portfolio
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-nested_learning_algo_trading-v01/NESTED_LEARNING_ALGORITHMIC_TRADING_MODEL.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-nested_learning_algo_trading-v01/NESTED_LEARNING_ALGORITHMIC_TRADING_MODEL.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *The Memory-Centric Portfolio — A Nested-Learning Architecture for Algorithmic Trading* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-nested_learning_algo_trading-v01
 
-BibTeX  
-@article{reynoso_memory_centric_portfolio_2025_v01,  
-  author    = {Alejandro Reynoso},  
-  title     = {The Memory{-}Centric Portfolio — A Nested{-}Learning Architecture for Algorithmic Trading},  
-  year      = {2025},  
-  version   = {v01},  
-  publisher = {GitHub},  
-  url       = {https://github.com/alexdibol/papers/releases/tag/papers-nested_learning_algo_trading-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_memory_centric_portfolio_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {The Memory{-}Centric Portfolio — A Nested{-}Learning Architecture for Algorithmic Trading},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-nested_learning_algo_trading-v01}
+}
+```
+
+---
 
 ## 60) Continuous Learning for Algorithmic Trading — A Nested Multi-Cadence Architecture
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-nested_algos_for_trading-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-nested_algos_for_trading-v01)
 
 ### Abstract
 Markets run on **multiple clocks**—microseconds (microstructure), hours (intraday), weeks (macro). **Single-timescale** learners either **thrash on noise** or **lag regime shifts**. This paper proposes a **nested learning architecture** that separates **rapid working memory** from **slower, budgeted consolidation**. **Fast weights** \(w\) update every step (Adam-style EMAs), acting as short-half-life filters that capture transient edges while compressing gradient history. **Slow weights** \(\theta\) update only at cadence boundaries when an **endogenous salience gate** opens; the gate blends **loss improvement**, **gradient magnitude**, and **volatility proxies**, with **smoothing**, **hysteresis**, and an explicit **write budget** to prevent over-learning.  
@@ -1749,26 +2006,31 @@ Empirically, we compare three deployments: **(1) DNN-Static** (pretrained, froze
 **Keywords:** continuous learning, nested learning, salience gating, working/long-term memory, online trading, auditability, write budgets, execution frictions
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-nested_algos_for_trading-v01/CONTINUOUS.LEARNING.ALGO.TRADING.MODEL.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-nested_algos_for_trading-v01/CONTINUOUS.LEARNING.ALGO.TRADING.MODEL.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Continuous Learning for Algorithmic Trading — A Nested Multi-Cadence Architecture* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-nested_algos_for_trading-v01
 
-BibTeX  
-@article{reynoso_continuous_learning_nested_trading_2025_v01,  
-  author    = {Alejandro Reynoso},  
-  title     = {Continuous Learning for Algorithmic Trading — A Nested Multi{-}Cadence Architecture},  
-  year      = {2025},  
-  version   = {v01},  
-  publisher = {GitHub},  
-  url       = {https://github.com/alexdibol/papers/releases/tag/papers-nested_algos_for_trading-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_continuous_learning_nested_trading_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Continuous Learning for Algorithmic Trading — A Nested Multi{-}Cadence Architecture},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-nested_algos_for_trading-v01}
 }
+```
+
+---
 
 ## 61) Boltzmann-Inspired Finance Machines
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-boltzmann_inspired_finance-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-boltzmann_inspired_finance-v01)
 
 ### Abstract
 This paper advances **Boltzmann-Inspired Finance Machines (BFMs)**: a compact family of **energy-based generative models** that learn joint distributions over financial variables by assigning **low energy (high probability)** to plausible configurations. We develop the statistical-mechanics foundation (energy functions, **Boltzmann weights**, partition function) and position the **Restricted Boltzmann Machine (RBM)** as the pedagogical core, trained via **Contrastive Divergence** and short-run Markov approximations. We relate BFMs to modern descendants—**score-based/denoising diffusion** and other energy-based formulations—that retain thermodynamic intuition while improving scalability and sample quality.  
@@ -1778,26 +2040,31 @@ A **Gaussian–Bernoulli** example shows how latent units capture recurring patt
 **Keywords:** energy-based models, Boltzmann machines, RBM, contrastive divergence, score-based models, order-book inference, stress testing, factor discovery
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-boltzmann_inspired_finance-v01/BOLTZMANN_INSPIRED_FINANCE.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-boltzmann_inspired_finance-v01/BOLTZMANN_INSPIRED_FINANCE.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Boltzmann-Inspired Finance Machines* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-boltzmann_inspired_finance-v01
 
-BibTeX  
-@article{reynoso_boltzmann_inspired_finance_machines_2025_v01,  
-  author    = {Alejandro Reynoso},  
-  title     = {Boltzmann{-}Inspired Finance Machines},  
-  year      = {2025},  
-  version   = {v01},  
-  publisher = {GitHub},  
-  url       = {https://github.com/alexdibol/papers/releases/tag/papers-boltzmann_inspired_finance-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_boltzmann_inspired_finance_machines_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Boltzmann{-}Inspired Finance Machines},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-boltzmann_inspired_finance-v01}
 }
+```
+
+---
 
 ## 62) Hilbert–Black–Scholes for Practitioners — A Spectral Playbook
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers_hilbert_black_scholes_practitioners-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers_hilbert_black_scholes_practitioners-v01)
 
 ### Abstract
 This paper offers a **desk-friendly framework** for recognizing when a derivatives model admits **Black–Scholes–style analytical structure** and how to exploit it—without claiming new functional analysis. In a risk-neutral setting, option pricing is treated as a **linear pricing semigroup** acting on a **Hilbert space of payoffs**. We define **Hilbert–Black–Scholes (HBS)** models as those whose discounted pricing **generator is diagonalizable** on a natural payoff subspace, yielding **spectral representations** (Fourier, exponential–affine, polynomial, Sturm–Liouville, Schrödinger).  
@@ -1810,27 +2077,31 @@ Outcome: **faster recognition** of closed-form structure, **systematic use** of 
 **Keywords:** spectral pricing, semigroups, diagonalization, Fourier/affine/polynomial methods, Sturm–Liouville, Schrödinger, Greeks, P&L explain
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers_hilbert_black_scholes_practitioners-v01/HILBERT_BLACK_AND_SCHOLES_FOR_PRACTITIONERS.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers_hilbert_black_scholes_practitioners-v01/HILBERT_BLACK_AND_SCHOLES_FOR_PRACTITIONERS.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Hilbert–Black–Scholes for Practitioners — A Spectral Playbook* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers_hilbert_black_scholes_practitioners-v01
 
-BibTeX  
-@article{reynoso_hilbert_black_scholes_practitioners_2025_v01,  
-  author    = {Alejandro Reynoso},  
-  title     = {Hilbert{\textendash}Black{\textendash}Scholes for Practitioners {\textemdash} A Spectral Playbook},  
-  year      = {2025},  
-  version   = {v01},  
-  publisher = {GitHub},  
-  url       = {https://github.com/alexdibol/papers/releases/tag/papers_hilbert_black_scholes_practitioners-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_hilbert_black_scholes_practitioners_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Hilbert{\textendash}Black{\textendash}Scholes for Practitioners {\textemdash} A Spectral Playbook},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers_hilbert_black_scholes_practitioners-v01}
+}
+```
+
+---
 
 ## 63) Energy Fields, Probability, and Finance — A Pedagogical Bridge
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-blotzmann_hilbert_probability_finance-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-blotzmann_hilbert_probability_finance-v01)
 
 ### Abstract
 This essay advances a unifying, **three-language** view of quantitative finance—**energy**, **probability**, and **Hilbert geometry**—and shows how deliberately switching among them clarifies practice. Finance “lives” in probability (risk-neutral measures, loss distributions, moments), yet tails, regime change, and portfolio-set shape are often compressed into thin summaries. From **statistical mechanics**, we treat an **energy field** as a cost/(minus-utility) landscape and use the **Boltzmann map** to turn energy into probability; **temperature** governs exploration vs. concentration and **entropy** measures spread across configurations. From **quantum/Hilbert methods**, we embed distributions as vectors, use inner products to compare strategies/risk profiles, and view pricing as linear operators with helpful **spectral** structure.  
@@ -1841,26 +2112,31 @@ where (under mild conditions) representations translate back and forth (up to co
 **Keywords:** Boltzmann map, entropy/temperature, energy-based views, Hilbert space, spectral pricing, portfolio/risk/derivatives pedagogy
 
 ### Download
-PDF:https://github.com/alexdibol/papers/releases/download/papers-blotzmann_hilbert_probability_finance-v01/ENERGY_FIELDS_PROBABILITY_AND_FINANCE.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-blotzmann_hilbert_probability_finance-v01/ENERGY_FIELDS_PROBABILITY_AND_FINANCE.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Energy Fields, Probability, and Finance — A Pedagogical Bridge* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-blotzmann_hilbert_probability_finance-v01
 
-BibTeX  
-@article{reynoso_energy_probability_finance_2025_v01,  
-  author    = {Alejandro Reynoso},  
-  title     = {Energy Fields, Probability, and Finance — A Pedagogical Bridge},  
-  year      = {2025},  
-  version   = {v01},  
-  publisher = {GitHub},  
-  url       = {https://github.com/alexdibol/papers/releases/tag/papers-blotzmann_hilbert_probability_finance-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_energy_probability_finance_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Energy Fields, Probability, and Finance — A Pedagogical Bridge},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-blotzmann_hilbert_probability_finance-v01}
 }
+```
+
+---
 
 ## 64) A Bellman Equation with Multiple Personality Syndrome — Bellman, Boltzmann, and Hamiltonian Views for Finance
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-bellman_boltzman_hilbert-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-bellman_boltzman_hilbert-v01)
 
 ### Abstract
 This pedagogical paper organizes familiar control concepts into a practitioner-ready **triad of viewpoints** for the same decision problem:  
@@ -1875,26 +2151,31 @@ Targeted at finance professionals and applied researchers, the contribution is a
 **Keywords:** dynamic programming, entropy-regularized RL, free energy, HJB, Hamiltonian operators, optimal execution, finance governance, Hilbert/quantum-inspired RL
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-bellman_boltzman_hilbert-v01/A_BELLMAN_EQUATION_WITH_MULTIPLE_PERSONALITY_SYNDROME.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-bellman_boltzman_hilbert-v01/A_BELLMAN_EQUATION_WITH_MULTIPLE_PERSONALITY_SYNDROME.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *A Bellman Equation with Multiple Personality Syndrome — Bellman, Boltzmann, and Hamiltonian Views for Finance* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-bellman_boltzman_hilbert-v01
 
-BibTeX  
-@article{reynoso_bellman_boltzmann_hamiltonian_2025_v01,  
-  author    = {Alejandro Reynoso},  
-  title     = {A Bellman Equation with Multiple Personality Syndrome — Bellman, Boltzmann, and Hamiltonian Views for Finance},  
-  year      = {2025},  
-  version   = {v01},  
-  publisher = {GitHub},  
-  url       = {https://github.com/alexdibol/papers/releases/tag/papers-bellman_boltzman_hilbert-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_bellman_boltzmann_hamiltonian_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {A Bellman Equation with Multiple Personality Syndrome — Bellman, Boltzmann, and Hamiltonian Views for Finance},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-bellman_boltzman_hilbert-v01}
 }
+```
+
+---
 
 ## 65) Agatha Christie Does Reinforcement Learning — Bellman, Boltzmann, and Hilbert as a No-Math Framework
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-agatha_christie_reinforcement_learning-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-agatha_christie_reinforcement_learning-v01)
 
 ### Abstract
 This essay presents a **theoretical bridge** between **reinforcement learning (RL)** and the craft of **mystery fiction**, using Agatha Christie’s planning style to ground core RL ideas. Three complementary “personalities” structure the framework:  
@@ -1906,27 +2187,31 @@ Together, they provide a **no-math mental model** for policies, value functions,
 **Keywords:** reinforcement learning, dynamic programming, entropy regularization, energy landscape, Hilbert space, exploration–exploitation, decision-making, finance
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-agatha_christie_reinforcement_learning-v01/AGATHAT.CHRISTIE.REVISITED.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-agatha_christie_reinforcement_learning-v01/AGATHAT.CHRISTIE.REVISITED.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Agatha Christie Does Reinforcement Learning — Bellman, Boltzmann, and Hilbert as a No-Math Framework* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-agatha_christie_reinforcement_learning-v01
 
-BibTeX  
-@article{reynoso_agatha_christie_rl_2025_v01,  
-  author    = {Alejandro Reynoso},  
-  title     = {Agatha Christie Does Reinforcement Learning — Bellman, Boltzmann, and Hilbert as a No{-}Math Framework},  
-  year      = {2025},  
-  version   = {v01},  
-  publisher = {GitHub},  
-  url       = {https://github.com/alexdibol/papers/releases/tag/papers-agatha_christie_reinforcement_learning-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_agatha_christie_rl_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Agatha Christie Does Reinforcement Learning — Bellman, Boltzmann, and Hilbert as a No{-}Math Framework},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-agatha_christie_reinforcement_learning-v01}
+}
+```
+
+---
 
 ## 66) Engineering the McKinsey Agent — Endogenous Molecular Intelligence for Finance
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-engineering_mckinsey_agent-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-engineering_mckinsey_agent-v01)
 
 ### Abstract
 This paper specifies an **Endogenous Molecular Intelligence (EMI)** system—a “**McKinsey agent**” that **constructs strategies from first principles** rather than emitting plausible prose. We argue next-token prediction is **structurally insufficient** for high-stakes finance and propose a four-layer hybrid architecture:  
@@ -1939,29 +2224,31 @@ An accompanying **Colab notebook** operationalizes the design for MFin/MBA audie
 **Keywords:** reasoning atoms, neuro-symbolic, contrastive two-tower, MARL, value manifold, constrained generation, governance
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-engineering_mckinsey_agent-v01/ENGINEERING_THE_MCKINSEY_AGENT.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-engineering_mckinsey_agent-v01/ENGINEERING_THE_MCKINSEY_AGENT.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Engineering the McKinsey Agent — Endogenous Molecular Intelligence for Finance* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-engineering_mckinsey_agent-v01
 
-BibTeX  
-@article{reynoso_engineering_mckinsey_agent_2025_v01,  
-  author    = {Alejandro Reynoso},  
-  title     = {Engineering the McKinsey Agent — Endogenous Molecular Intelligence for Finance},  
-  year      = {2025},  
-  version   = {v01},  
-  publisher = {GitHub},  
-  url       = {https://github.com/alexdibol/papers/releases/tag/papers-engineering_mckinsey_agent-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_engineering_mckinsey_agent_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Engineering the McKinsey Agent — Endogenous Molecular Intelligence for Finance},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-engineering_mckinsey_agent-v01}
 }
+```
 
-
-
+---
 
 ## 67) Relativistic Finance. Paper 1 of 6.  A Special Relativity Geometry for Finance
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-einsgtein_markowitz-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-einsgtein_markowitz-v01)
 
 ### Abstract
 This paper imagines **Albert Einstein** and **Harry Markowitz** as joint architects of a **financial spacetime** where expectations, risks, and portfolios acquire **relativistic geometry**. Payoffs are modeled as **four-vectors**: a time-like component for economic value and space-like components for orthogonal risk exposures. A **Minkowski-type metric**, with a market-wide “financial speed of light” linking value and risk units, defines an **invariant quadratic form**—a financial interval—shared by admissible investors.  
@@ -1971,27 +2258,31 @@ Heterogeneous risk aversion corresponds to different frames in a **flat** financ
 **Keywords:** Minkowski finance, financial spacetime, Lorentz frames, CAPM geometry, beta as alignment, general-relativistic extensions
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-einsgtein_markowitz-v01/CHAPTER.0.RELATIVISTIC.FINANCE.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-einsgtein_markowitz-v01/CHAPTER.0.RELATIVISTIC.FINANCE.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Relativistic Finance. Paper 1 of 6* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-einsgtein_markowitz-v01
 
-BibTeX  
-@article{reynoso_relativistic_finance_ch0_2025_v01,  
-  author    = {Alejandro Reynoso},  
-  title     = {Paper 1. Relativistic Finance},  
-  year      = {2025},  
-  version   = {v01},  
-  publisher = {GitHub},  
-  url       = {https://github.com/alexdibol/papers/releases/tag/papers-einsgtein_markowitz-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_relativistic_finance_ch0_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Relativistic Finance. Paper 1 of 6},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-einsgtein_markowitz-v01}
+}
+```
+
+---
 
 ## 68) Relativistic Finance: Paper 2 of 6. A General-Relativity Approach to Fragmented Markets and Optimal Arbitrage
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-general_relativity_fragmented_markets-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-general_relativity_fragmented_markets-v01)
 
 ### Abstract
 We develop a **relativistic geometric framework** for fragmented financial markets, dispersion, and arbitrage. The financial system is modeled as a **market manifold** of locations—jurisdictions, balance sheets, funding channels, institutional sectors—with a **state-dependent metric** encoding risk, funding, capital, and liquidity. **Assets** are invariant “financial masses” (payoff identities); **prices** arise as **Lagrange multipliers** that clear markets and eliminate profitable **geodesic loops** (buy–transport–sell cycles) in curved market spacetime. This yields a clean separation of (i) **invariants** (contracts, no-arbitrage constraints), (ii) **geometry** (structure/fragmentation), and (iii) **equilibrium labels** (prices, premia, flows).  
@@ -2001,28 +2292,31 @@ Intended as a foundation for **monetary policy**, **development economics**, and
 **Keywords:** market geometry, fragmentation, geodesics, arbitrage loops, law of one price, curvature premia, policy transmission
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-general_relativity_fragmented_markets-v01/GENERAL.REALTIVITY.APPROACH.TO.FRAGMENTED.MARKETS.AND.OPTOIMAL.ARBITRAGE.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-general_relativity_fragmented_markets-v01/GENERAL.REALTIVITY.APPROACH.TO.FRAGMENTED.MARKETS.AND.OPTOIMAL.ARBITRAGE.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *A General-Relativity Approach to Fragmented Markets and Optimal Arbitrage. Paper 2 of 6* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-general_relativity_fragmented_markets-v01
 
-BibTeX  
-@article{reynoso_gr_fragmented_markets_2025_v01,  
-  author    = {Alejandro Reynoso},  
-  title     = {A General{-}Relativity Approach to Fragmented Markets and Optimal Arbitrage. Paper 2 of 6},  
-  year      = {2025},  
-  version   = {v01},  
-  publisher = {GitHub},  
-  url       = {https://github.com/alexdibol/papers/releases/tag/papers-general_relativity_fragmented_markets-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_gr_fragmented_markets_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {A General{-}Relativity Approach to Fragmented Markets and Optimal Arbitrage. Paper 2 of 6},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-general_relativity_fragmented_markets-v01}
 }
+```
 
-
+---
 
 ## 69) Relativistic Finance: Paper 3 of 6. Layered Traders on a Common Market Manifold
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-layered_traders_relativistic-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-layered_traders_relativistic-v01)
 
 ### Abstract
 This third essay in a six-paper series extends a **relativistic geometry of markets** to explain how heterogeneous trading styles can **coexist on a single market manifold** without fragmenting into separate “micro” and “macro” markets. Papers I–II established (i) portfolios/payoffs as **four-vectors** in a Minkowski-type space with a common financial metric and (ii) a **curved market manifold** capturing frictions and segmentation. Here, we retain **one payoff universe** and **one underlying manifold** and study three archetypes—**high-frequency**, **technical**, and **fundamental** traders.  
@@ -2033,27 +2327,31 @@ The chapter is conceptual, providing a clean geometric language for **microstruc
 **Keywords:** market manifold, effective metrics, layered trading styles, geodesics, no-arbitrage, revealed geometry, time-scale separation
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-layered_traders_relativistic-v01/CHAPTER.3.RELATIVISTIC.FINANCE.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-layered_traders_relativistic-v01/CHAPTER.3.RELATIVISTIC.FINANCE.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Relativistic Finance: Layered Traders on a Common Market Manifold. Paper 3 of 6* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-layered_traders_relativistic-v01
 
-BibTeX  
-@article{reynoso_relativistic_finance_ch3_2025_v01,  
-  author    = {Alejandro Reynoso},  
-  title     = {Paper 3.{\textemdash} Relativistic Finance: Layered Traders on a Common Market Manifold},  
-  year      = {2025},  
-  version   = {v01},  
-  publisher = {GitHub},  
-  url       = {https://github.com/alexdibol/papers/releases/tag/papers-layered_traders_relativistic-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_relativistic_finance_ch3_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Relativistic Finance: Layered Traders on a Common Market Manifold. Paper 3 of 6},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-layered_traders_relativistic-v01}
 }
+```
 
+---
 
-## 70)  Relativistic Finance: Paper 4 of 6. Price Shocks in Layered Algorithmic Markets
+## 70) Relativistic Finance: Paper 4 of 6. Price Shocks in Layered Algorithmic Markets
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-price_shocks_relativistic_envioronments-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-price_shocks_relativistic_envioronments-v01)
 
 ### Abstract
 This chapter extends the **relativistic geometry of finance** to the algorithmic era. Keeping the common backbone from Papers I–III—**contracts as invariant “financial masses,”** trading environments as points on a **market manifold,** and **frictions as a financial metric** enforcing a geodesic law-of-one-price—we organize heterogeneous **algorithmic traders into clusters** that share one spacetime but **experience different effective geometries**.  
@@ -2064,27 +2362,31 @@ The contribution is a **structural sensitivity analysis** of equilibrium price f
 **Keywords:** market manifold, effective metrics, frames, layered algorithms, geodesic law-of-one-price, demand vs. supply shocks, sensitivity analysis
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-price_shocks_relativistic_envioronments-v01/CHAPTER.4.RELATIVISTIC.FINANCE.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-price_shocks_relativistic_envioronments-v01/CHAPTER.4.RELATIVISTIC.FINANCE.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Relativistic Finance: Price Shocks in Layered Algorithmic Markets. Paper 4 of 6* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-price_shocks_relativistic_envioronments-v01
 
-BibTeX  
-@article{reynoso_relativistic_finance_ch4_2025_v01,  
-  author    = {Alejandro Reynoso},  
-  title     = {Paper 4. {\textemdash} Relativistic Finance: Price Shocks in Layered Algorithmic Markets},  
-  year      = {2025},  
-  version   = {v01},  
-  publisher = {GitHub},  
-  url       = {https://github.com/alexdibol/papers/releases/tag/papers-price_shocks_relativistic_envioronments-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_relativistic_finance_ch4_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Relativistic Finance: Price Shocks in Layered Algorithmic Markets. Paper 4 of 6},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-price_shocks_relativistic_envioronments-v01}
+}
+```
+
+---
 
 ## 71) Relativistic Finance: Paper 5 of 6. Policy, Curvature, and Market Geometry
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-policy_gravitation_relativistic-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-policy_gravitation_relativistic-v01)
 
 ### Abstract
 We develop a **geometric framework** for financial regulation, monetary policy, and development economics on a **market spacetime**. Assets are invariant **“financial masses,”** locations are points on a **manifold**, and **costs/frictions** define a **metric** whose **curvature** captures systematic variation in the cost of transporting financial mass across locations—**steep** regions (constrained, illiquid, segmented) versus **flat** regions (integrated, low-friction).  
@@ -2094,27 +2396,31 @@ In this view, the **law of one price** is a **geodesic constraint**; **arbitrage
 **Keywords:** market spacetime, curvature, policy as geometry, law of one price, metric learning, financial inclusion, capital flows
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-policy_gravitation_relativistic-v01/CHAPTER.5.RELATIVISTIC.FINANCE.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-policy_gravitation_relativistic-v01/CHAPTER.5.RELATIVISTIC.FINANCE.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2025). *Relativistic Finance: Policy, Curvature, and Market Geometry. Paper 5 of 6* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-policy_gravitation_relativistic-v01
 
-BibTeX  
-@article{reynoso_relativistic_finance_ch5_2025_v01,  
-  author    = {Alejandro Reynoso},  
-  title     = {Paper 5 {\textemdash} Relativistic Finance: Policy, Curvature, and Market Geometry},  
-  year      = {2025},  
-  version   = {v01},  
-  publisher = {GitHub},  
-  url       = {https://github.com/alexdibol/papers/releases/tag/papers-policy_gravitation_relativistic-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_relativistic_finance_ch5_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Relativistic Finance: Policy, Curvature, and Market Geometry. Paper 5 of 6},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-policy_gravitation_relativistic-v01}
+}
+```
+
+---
 
 ## 72) Relativistic Finance: Paper 6 of 6. Broken Markets and the Dynamics of Relativistic Re-composition
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-super_geodesics_general_relativity_fionance-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-super_geodesics_general_relativity_fionance-v01)
 
 ### Abstract
 Modern finance already thinks geometrically—risk, diversification, and pricing live in a structured space—yet most formulations assume **one underlying market geometry**. This chapter relaxes that assumption. We model a common payoff universe over a market manifold  but allow **segment-specific metrics**  (jurisdictions, balance-sheet regimes, microstructures), formalize **broken geometry** when no single global metric can rationalize observed costs, and then **lift the metrics themselves** to a higher-dimensional configuration space. There we define an **error functional** (law-of-one-price violations + incompatibilities on overlaps) and derive **meta-geodesic / gradient-flow dynamics** showing how arbitrage, policy, and technology push segments toward or away from coherence. The framework explains persistent cross-segment bases, regulatory/institutional arbitrage, technological discontinuities (e.g., DeFi vs. banks), and crisis-time discontinuities as motions in the **space of geometries**. A worked two-location/two-metric toy model illustrates identification, reconciliation, and conditions for persistent fragmentation. The result is a scaffold for empirical work and policy design in **fragmented but coupled** financial systems.
@@ -2122,27 +2428,33 @@ Modern finance already thinks geometrically—risk, diversification, and pricing
 **Keywords:** broken geometry, segment metrics, law of one price, meta-geodesics, fragmentation, arbitrage coupling, manifold learning, financial spacetime
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-super_geodesics_general_relativity_fionance-v01/CHAPTER.6.RELATIVISTIC.FINANCE.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-super_geodesics_general_relativity_fionance-v01/CHAPTER.6.RELATIVISTIC.FINANCE.pdf)  
 
 ### How to Cite
 **APA**  
 Reynoso, A. (2025). *Relativistic Finance. Super-Geodesics & Broken Geometry. Paper 6 of 6* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-super_geodesics_general_relativity_fionance-v01
 
+* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-super_geodesics_general_relativity_fionance-v01
+
 **BibTeX**
+
+```bibtex
 @article{reynoso_relativistic_finance_ch6_2025_v01,
   author    = {Alejandro Reynoso},
-  title     = {Relativistic Finance — Paper 6: Super{-}Geodesics \& Broken Geometry},
+  title     = {Relativistic Finance. Super-Geodesics \& Broken Geometry. Paper 6 of 6},
   year      = {2025},
   version   = {v01},
   publisher = {GitHub},
   url       = {https://github.com/alexdibol/papers/releases/tag/papers-super_geodesics_general_relativity_fionance-v01}
 }
+```
 
+---
 
 ## 73) Extensions to the Study of Relativistic Finance: Paper 1 of 3. Empirical Geometry of Markets
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-empirical_relativistic_finance-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-empirical_relativistic_finance-v01)
 
 ### Abstract
 This chapter brings the relativistic geometry of finance into **direct contact with data**. We treat the financial speed of light \(c\) as a **structural bound** on risk-adjusted returns and estimate it from realized Sharpe ratios using **Extreme Value Theory** (block maxima / GEV), yielding an empirical upper endpoint for performance. In parallel, we reinterpret persistent deviations from **Covered Interest Parity (CIP)** as **geodesic deficits** on a global funding manifold—differences in action between direct and synthetic USD–EUR funding paths. Regressions on proxies for **regulatory capital intensity**, **repo stress**, and **FX volatility** identify a ridge of elevated curvature tied to balance-sheet constraints and Atlantic asymmetries. Together, these results provide a measurement toolkit—\(\hat c\), curvature, and structural volatility—that reframes “anomalies” as **geometric features of a curved financial spacetime**, designed to feed manifold-aware dashboards and, in future work, the **losses and constraints** of generative and agentic portfolio systems.
@@ -2150,27 +2462,33 @@ This chapter brings the relativistic geometry of finance into **direct contact w
 **Keywords:** financial spacetime, extreme value theory, Sharpe upper bound, CIP basis, geodesic deficit, funding curvature, manifold learning
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-empirical_relativistic_finance-v01/CHAPTER.7.RELATIVISTIC.FINANCE.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-empirical_relativistic_finance-v01/CHAPTER.7.RELATIVISTIC.FINANCE.pdf)  
 
 ### How to Cite
 **APA**  
 Reynoso, A. (2025). *Extensions to the Study of Relativistic Finance: Empirical Geometry of Markets. Paper 1 of 3* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-empirical_relativistic_finance-v01
 
+* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-empirical_relativistic_finance-v01
+
 **BibTeX**
+
+```bibtex
 @article{reynoso_relativistic_finance_ch7_2025_v01,
   author    = {Alejandro Reynoso},
-  title     = {Extensions of Relativistic Finance: Part 1. Empirical Geometry of Markets},
+  title     = {Extensions to the Study of Relativistic Finance: Empirical Geometry of Markets. Paper 1 of 3},
   year      = {2025},
   version   = {v01},
   publisher = {GitHub},
   url       = {https://github.com/alexdibol/papers/releases/tag/papers-empirical_relativistic_finance-v01}
 }
+```
 
+---
 
 ## 74) Extensions to the Study of Relativistic Finance: Paper 2 of 3 Generative, Geometry-Aware Portfolio Construction
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-generative_algo_trading_relativity-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-generative_algo_trading_relativity-v01)
 
 ### Abstract
 This chapter proposes a geometric architecture for **context-aware portfolio generation** that integrates special-relativity analogies, **manifold learning**, and **modern generative models**. Markets are represented as a **learned manifold** with a metric: financial contracts act as invariant “masses,” locations encode funding and institutional regimes, and frictions define geodesic distances. Free-form investor and market context is embedded into a triplet \((z, g, \Lambda)\): a manifold location \(z\), a **local metric** \(g\) capturing implementation cost and risk geometry, and a **Lorentz-type frame** \(\Lambda\) encoding risk appetite, horizon, and leverage tolerance. A curated library of **strategy atoms** (factor tilts, overlays, hedges) is composed into portfolio **molecules** by a generative or search engine that optimizes utility under \((z, g, \Lambda)\).
@@ -2180,27 +2498,33 @@ The design yields three advantages over black-box recommenders: (1) **Geodesic l
 **Keywords:** market manifold, geodesic no-arbitrage, strategy atoms/molecules, context embeddings, generative advisors, governance
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-generative_algo_trading_relativity-v01/CHAPTER.10.RELATIVISTIC.FINANCE.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-generative_algo_trading_relativity-v01/CHAPTER.10.RELATIVISTIC.FINANCE.pdf)  
 
 ### How to Cite
 **APA**  
 Reynoso, A. (2025). *Extensions to the Study of Relativistic Finance: Paper 2 of 3. Generative, Geometry-Aware Portfolio Construction* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-generative_algo_trading_relativity-v01
 
+* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-generative_algo_trading_relativity-v01
+
 **BibTeX**
+
+```bibtex
 @article{reynoso_relativistic_finance_ch10_2025_v01,
   author    = {Alejandro Reynoso},
-  title     = {Extensions of Relativistic Finance: Part 2. Generative, Geometry-Aware Portfolio Construction},
+  title     = {Extensions to the Study of Relativistic Finance: Paper 2 of 3. Generative, Geometry-Aware Portfolio Construction},
   year      = {2025},
   version   = {v01},
   publisher = {GitHub},
   url       = {https://github.com/alexdibol/papers/releases/tag/papers-generative_algo_trading_relativity-v01}
 }
+```
 
+---
 
 ## 75) Extensions to the Study of Relativistic Finance: Paper 3 of 3. Machine-Learned Market Spacetime
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-relativistic_machine_learning_finance-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-relativistic_machine_learning_finance-v01)
 
 ### Abstract
 We develop a machine-learning framework that treats financial markets as a **latent spacetime to be learned from data** rather than postulated a priori. Extending the relativistic analogy (portfolios as four-vectors), the cross-section of **contracts, venues, and trader types** is mapped to a shared **market manifold** with an **unknown metric**. A **location encoder** sends observable attributes (jurisdiction, venue, horizon, funding regime) to latent coordinates; a **parametric metric** induces geodesic distances trained to rationalize **prices, flows, and funding costs**.
@@ -2212,26 +2536,33 @@ The **geodesic law-of-one-price** is embedded as an inductive bias: cross-locati
 **Keywords:** latent market manifold, parametric metric learning, trader frames, geodesic no-arbitrage, disentanglement, fragmented markets
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-relativistic_machine_learning_finance-v01/CHAPTER.8.RELATIVISTIC.FINANCE.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-relativistic_machine_learning_finance-v01/CHAPTER.8.RELATIVISTIC.FINANCE.pdf)  
 
 ### How to Cite
 **APA**  
 Reynoso, A. (2025). *Extensions to the Study of Relativistic Finance: Paper 3 of 3  Machine-Learned Market Spacetime* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-relativistic_machine_learning_finance-v01
 
+* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-relativistic_machine_learning_finance-v01
+
 **BibTeX**
+
+```bibtex
 @article{reynoso_relativistic_finance_ch8_2025_v01,
   author    = {Alejandro Reynoso},
-  title     = {Extensions of Relativistic Finance:Paper 3 of 3. Machine{-}Learned Market Spacetime},
+  title     = {Extensions to the Study of Relativistic Finance: Paper 3 of 3  Machine-Learned Market Spacetime},
   year      = {2025},
   version   = {v01},
   publisher = {GitHub},
   url       = {https://github.com/alexdibol/papers/releases/tag/papers-relativistic_machine_learning_finance-v01}
 }
+```
+
+---
 
 ## 76) Accelerated Intelligence, Slower Institutions: A Finance Practitioner Reflects on Jensen Huang’s Worldview
 
 Author: Alejandro Reynoso  
-Version: v01e · Release: https://github.com/alexdibol/papers/releases/tag/papers-ai_revolution_financial_practice-v01e
+Version: v01e · [Release](https://github.com/alexdibol/papers/releases/tag/papers-ai_revolution_financial_practice-v01e)
 
 ### Abstract
 Jensen Huang is often quoted for the spectacle: GPUs, AI factories, 100,000× improvements, and a future in which “human” becomes the primary programming language. Those lines are memorable, but for financial practitioners they are not the point. The point is the balance sheet that sits behind the rhetoric, the risk posture implied by the architecture, and the institutional friction that determines whether “intelligence as a utility” becomes a productivity dividend or a governance crisis.
@@ -2239,27 +2570,33 @@ Jensen Huang is often quoted for the spectacle: GPUs, AI factories, 100,000× im
 This essay is a reflection rather than a recap. I treat Huang’s ideas as a set of prompts that force finance to re-price three things that we have historically priced poorly: (i) compute as capital, not an expense; (ii) models as regulated decision instruments, not software features; and (iii) time-to-deployment as a risk factor, not a project-management KPI. If GPUs are the industrial machinery of modern intelligence, then finance must learn to read the new factory: how it generates cash flow, how it concentrates operational risk, how it reshapes labor, and how it should be governed under existing model-risk doctrine. The conclusion is not that the AI era is inevitably prosperous. The conclusion is that prosperity is plausible only if our institutions learn to move almost as fast as our accelerators.
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-ai_revolution_financial_practice-v01e/AI_REVOLUTION_FOR_FINANCIAL_PRACTITIONERS.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-ai_revolution_financial_practice-v01e/AI_REVOLUTION_FOR_FINANCIAL_PRACTITIONERS.pdf)  
 
 ### How to Cite
 **APA**  
 Reynoso, A. (2026). *Accelerated Intelligence, Slower Institutions: A Finance Practitioner Reflects on Jensen Huang’s Worldview* (Version v01e). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-ai_revolution_financial_practice-v01e
 
+* (Version v01e). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-ai_revolution_financial_practice-v01e
+
 **BibTeX**
 
-    @article{reynoso_accelerated_intelligence_slower_institutions_2026_v01e,
-      author    = {Alejandro Reynoso},
-      title     = {Accelerated Intelligence, Slower Institutions: A Finance Practitioner Reflects on Jensen Huang’s Worldview},
-      year      = {2026},
-      version   = {v01e},
-      publisher = {GitHub},
-      url       = {https://github.com/alexdibol/papers/releases/tag/papers-ai_revolution_financial_practice-v01e}
-    }
+```bibtex
+@article{reynoso_accelerated_intelligence_slower_institutions_2026_v01e,
+  author    = {Alejandro Reynoso},
+  title     = {Accelerated Intelligence, Slower Institutions: A Finance Practitioner Reflects on Jensen Huang’s Worldview},
+  year      = {2026},
+  version   = {v01e},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-ai_revolution_financial_practice-v01e}
+}
+```
+
+---
 
 ## 77) The Dual-Anchor Equilibrium of Bitcoin: Short-Run ETF Activity Sensitivities and Long-Run Cointegration Screening
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-bitcoin_cointegration-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-bitcoin_cointegration-v01)
 
 ### Abstract
 This paper provides two complementary empirical views of institutional Bitcoin adoption in the spot ETF era. Module I estimates short-run sensitivities of IBIT activity to major asset classes (SPY, QQQ, GLD, TLT) using linear regressions reported with beta coefficients and t-statistics. Module II implements a first-principles Engle–Granger screening engine to identify candidate long-run equilibrium linkages between BTC-USD and a broad ETF cohort under a dual-anchor design: (i) a price anchor using ETF close levels and (ii) a liquidity anchor using a log-dollar-volume proxy log(ptvt + ϵ). The cointegration engine uses an SVD-stable OLS solution via a Moore–Penrose pseudoinverse and ranks candidates by a DF-style residual mean-reversion statistic. All results are produced from a single reproducible run and are labeled Not verified; they require independent replication and review.
@@ -2269,28 +2606,33 @@ This paper provides two complementary empirical views of institutional Bitcoin a
 **JEL Codes:** G11, G12, G14, C22
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-bitcoin_cointegration-v01/BITCOIN_COINTEGRATION.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-bitcoin_cointegration-v01/BITCOIN_COINTEGRATION.pdf)  
 
 ### How to Cite
 **APA**  
 Reynoso, A. (2026). *The Dual-Anchor Equilibrium of Bitcoin: Short-Run ETF Activity Sensitivities and Long-Run Cointegration Screening* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-bitcoin_cointegration-v01
 
+* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-bitcoin_cointegration-v01
+
 **BibTeX**
 
-    @article{reynoso_bitcoin_cointegration_2026_v01,
-      author    = {Alejandro Reynoso},
-      title     = {The Dual-Anchor Equilibrium of Bitcoin: Short-Run ETF Activity Sensitivities and Long-Run Cointegration Screening},
-      year      = {2026},
-      version   = {v01},
-      publisher = {GitHub},
-      url       = {https://github.com/alexdibol/papers/releases/tag/papers-bitcoin_cointegration-v01}
-    }
+```bibtex
+@article{reynoso_bitcoin_cointegration_2026_v01,
+  author    = {Alejandro Reynoso},
+  title     = {The Dual-Anchor Equilibrium of Bitcoin: Short-Run ETF Activity Sensitivities and Long-Run Cointegration Screening},
+  year      = {2026},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-bitcoin_cointegration-v01}
+}
+```
 
+---
 
 ## 78) Layered Intelligence in Motion: Building a Minimalistic Self-Driving Architecture and Its Transferability to Finance, Trading, and Consulting
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-self_driving_cars-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-self_driving_cars-v01)
 
 ### Abstract
 This paper presents a conceptual and architectural analysis of a minimalistic autonomous driving simulation designed as an educational laboratory. It is written for master-level graduate students in non-technical disciplines—including business administration, finance, consulting, and management—as well as practitioners who work with artificial intelligence systems in professional contexts without formal training in computer science or engineering.  
@@ -2302,26 +2644,31 @@ By explaining each component in structural and conceptual terms—without relyin
 **Keywords:** autonomous systems, self-driving simulation, layered intelligence, hybrid AI architectures, transfer learning, finance, algorithmic trading, consulting, AI education
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-self_driving_cars-v01/MINIMALISTIC.SELF.DRIVING.ARCHITECTURE.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-self_driving_cars-v01/MINIMALISTIC.SELF.DRIVING.ARCHITECTURE.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2026). *Layered Intelligence in Motion: Building a Minimalistic Self-Driving Architecture and Its Transferability to Finance, Trading, and Consulting* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-self_driving_cars-v01
 
-BibTeX  
-@article{reynoso_layered_intelligence_in_motion_2026_v01,  
-  author    = {Alejandro Reynoso},  
-  title     = {Layered Intelligence in Motion: Building a Minimalistic Self-Driving Architecture and Its Transferability to Finance, Trading, and Consulting},  
-  year      = {2026},  
-  version   = {v01},  
-  publisher = {GitHub},  
-  url       = {https://github.com/alexdibol/papers/releases/tag/papers-self_driving_cars-v01}  
+**BibTeX**
+
+```bibtex
+@article{reynoso_layered_intelligence_in_motion_2026_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Layered Intelligence in Motion: Building a Minimalistic Self-Driving Architecture and Its Transferability to Finance, Trading, and Consulting},
+  year      = {2026},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-self_driving_cars-v01}
 }
+```
+
+---
 
 ## 79) An Auditable Agentic Architecture for Regime-Aware Algorithmic Stock Trading Using Synthetic Structured and Unstructured Data
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_equities-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_equities-v01)
 
 ### Abstract
 This paper develops the conceptual design of a governance-first, agentic algorithmic trading system for equities. The proposed system uses a LangGraph-style state architecture to coordinate multiple specialized agents responsible for stock universe selection, synthetic market data generation, synthetic unstructured information generation, data quality review, sentiment extraction, social network analysis, hidden Markov model regime inference, signal construction, portfolio formation, transaction cost and slippage estimation, backtesting, stress testing, audit review, and final approval or rejection.
@@ -2333,27 +2680,31 @@ The paper presents the system as a real-life project blueprint for a fully worki
 **Keywords:** agentic AI, algorithmic trading, regime-aware trading, LangGraph, synthetic data, hidden Markov models, governance-first architecture, audit trail, backtesting, stress testing, transaction costs, portfolio construction
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-algo_systems_equities-v01/EQUITIES.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-algo_systems_equities-v01/EQUITIES.pdf)  
 
 ### How to Cite
-APA  
+**APA**  
 Reynoso, A. (2026). *An Auditable Agentic Architecture for Regime-Aware Algorithmic Stock Trading Using Synthetic Structured and Unstructured Data* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_equities-v01
 
-BibTeX  
-@article{reynoso_auditable_agentic_architecture_2026_v01,  
-  author    = {Alejandro Reynoso},  
-  title     = {An Auditable Agentic Architecture for Regime-Aware Algorithmic Stock Trading Using Synthetic Structured and Unstructured Data},  
-  year      = {2026},  
-  version   = {v01},  
-  publisher = {GitHub},  
-  url       = {https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_equities-v01}  
-}
+**BibTeX**
 
+```bibtex
+@article{reynoso_auditable_agentic_architecture_2026_v01,
+  author    = {Alejandro Reynoso},
+  title     = {An Auditable Agentic Architecture for Regime-Aware Algorithmic Stock Trading Using Synthetic Structured and Unstructured Data},
+  year      = {2026},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_equities-v01}
+}
+```
+
+---
 
 ## 80) An Auditable Agentic Architecture for Regime-Aware Oil Futures Trading Using Synthetic Term-Structure Data
 
-Author: Alejandro Reynoso
-Version: v01 · Release: [https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_oil-v01](https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_oil-v01)
+Author: Alejandro Reynoso  
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_oil-v01)
 
 ### Abstract
 
@@ -2366,28 +2717,31 @@ The architecture is therefore not merely a trading bot. It is a governed artific
 **Keywords:** agentic AI, oil futures trading, regime-aware trading, LangGraph, synthetic term-structure data, hidden Markov models, governance-first architecture, audit trail, contract-level signals, long-short allocation, stress testing, transaction costs, slippage, model evaluation
 
 ### Download
-
-PDF: [https://github.com/alexdibol/papers/releases/download/papers-algo_systems_oil-v01/OIL.pdf](https://github.com/alexdibol/papers/releases/download/papers-algo_systems_oil-v01/OIL.pdf)
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-algo_systems_oil-v01/OIL.pdf)  
 
 ### How to Cite
+**APA**  
+Reynoso, A. (2026). *An Auditable Agentic Architecture for Regime-Aware Oil Futures Trading Using Synthetic Term-Structure Data* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_oil-v01
 
-APA
-Reynoso, A. (2026). *An Auditable Agentic Architecture for Regime-Aware Oil Futures Trading Using Synthetic Term-Structure Data* (Version v01). GitHub. [https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_oil-v01](https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_oil-v01)
+**BibTeX**
 
-BibTeX
+```bibtex
 @article{reynoso_auditable_agentic_architecture_oil_futures_2026_v01,
-author    = {Alejandro Reynoso},
-title     = {An Auditable Agentic Architecture for Regime-Aware Oil Futures Trading Using Synthetic Term-Structure Data},
-year      = {2026},
-version   = {v01},
-publisher = {GitHub},
-url       = {[https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_oil-v01}](https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_oil-v01})
+  author    = {Alejandro Reynoso},
+  title     = {An Auditable Agentic Architecture for Regime-Aware Oil Futures Trading Using Synthetic Term-Structure Data},
+  year      = {2026},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_oil-v01}
 }
+```
+
+---
 
 ## 81) An Auditable Agentic Architecture for Regime-Aware FX Carry Trading Across Five Currencies
 
-Author: Alejandro Reynoso
-Version: v01 · Release: [https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_fx-v01](https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_fx-v01)
+Author: Alejandro Reynoso  
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_fx-v01)
 
 ### Abstract
 
@@ -2400,28 +2754,61 @@ The system is presented as a synthetic but realistic tutorial blueprint for a go
 **Keywords:** agentic AI, FX carry trading, foreign exchange, regime-aware trading, LangGraph, synthetic FX macro data, hidden Markov models, currency-level carry evaluation, long-short pairs, carry basket coordination, carry-unwind stress testing, execution costs, financing adjustment, audit trail, governance-first architecture
 
 ### Download
-
-PDF: [https://github.com/alexdibol/papers/releases/download/papers-algo_systems_fx-v01/FX.pdf](https://github.com/alexdibol/papers/releases/download/papers-algo_systems_fx-v01/FX.pdf)
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-algo_systems_fx-v01/FX.pdf)  
 
 ### How to Cite
+**APA**  
+Reynoso, A. (2026). *An Auditable Agentic Architecture for Regime-Aware FX Carry Trading Across Five Currencies* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_fx-v01
 
-APA
-Reynoso, A. (2026). *An Auditable Agentic Architecture for Regime-Aware FX Carry Trading Across Five Currencies* (Version v01). GitHub. [https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_fx-v01](https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_fx-v01)
+**BibTeX**
 
-BibTeX
+```bibtex
 @article{reynoso_auditable_agentic_architecture_fx_carry_2026_v01,
-author    = {Alejandro Reynoso},
-title     = {An Auditable Agentic Architecture for Regime-Aware FX Carry Trading Across Five Currencies},
-year      = {2026},
-version   = {v01},
-publisher = {GitHub},
-url       = {[https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_fx-v01}](https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_fx-v01})
+  author    = {Alejandro Reynoso},
+  title     = {An Auditable Agentic Architecture for Regime-Aware FX Carry Trading Across Five Currencies},
+  year      = {2026},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_fx-v01}
 }
+```
+
+---
+
+## 82) Algorithmic Systems — Agentic Model for Credit Markets
+
+Author: Alejandro Reynoso  
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_credit-v01)
+
+### Abstract
+No abstract is included in the GitHub release metadata.
+
+### Download
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-algo_systems_credit-v01/CREDIT.pdf)  
+
+### How to Cite
+**APA**  
+Reynoso, A. (2026). *Algorithmic Systems — Agentic Model for Credit Markets* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_credit-v01
+
+**BibTeX**
+
+```bibtex
+@article{reynoso_algo_systems_credit_2026_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Algorithmic Systems — Agentic Model for Credit Markets},
+  year      = {2026},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_credit-v01}
+}
+```
+
+---
 
 ## 83) Regime-Aware Greeks Sensitivity Trading: A Governance-First Multi-Agent Architecture for Volatility Exposure Geometry
 
-Author: Alejandro Reynoso
-Version: v01 · Release: [https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_volatility-v01](https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_volatility-v01)
+Author: Alejandro Reynoso  
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_volatility-v01)
 
 ### Abstract
 
@@ -2434,28 +2821,31 @@ The design separates exposure interpretation from execution mapping and separate
 **Keywords:** agentic AI, volatility trading, derivatives trading, Greeks, Delta, Gamma, Vega, Theta, Rho, regime-aware trading, Hidden Markov models, sensitivity geometry, option portfolios, multi-agent architecture, stress testing, audit trail, governance-first architecture
 
 ### Download
-
-PDF: [https://github.com/alexdibol/papers/releases/download/papers-algo_systems_volatility-v01/VOLATILITY.pdf](https://github.com/alexdibol/papers/releases/download/papers-algo_systems_volatility-v01/VOLATILITY.pdf)
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-algo_systems_volatility-v01/VOLATILITY.pdf)  
 
 ### How to Cite
+**APA**  
+Reynoso, A. (2026). *Regime-Aware Greeks Sensitivity Trading: A Governance-First Multi-Agent Architecture for Volatility Exposure Geometry* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_volatility-v01
 
-APA
-Reynoso, A. (2026). *Regime-Aware Greeks Sensitivity Trading: A Governance-First Multi-Agent Architecture for Volatility Exposure Geometry* (Version v01). GitHub. [https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_volatility-v01](https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_volatility-v01)
+**BibTeX**
 
-BibTeX
+```bibtex
 @article{reynoso_regime_aware_greeks_sensitivity_trading_2026_v01,
-author    = {Alejandro Reynoso},
-title     = {Regime-Aware Greeks Sensitivity Trading: A Governance-First Multi-Agent Architecture for Volatility Exposure Geometry},
-year      = {2026},
-version   = {v01},
-publisher = {GitHub},
-url       = {[https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_volatility-v01}](https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_volatility-v01})
+  author    = {Alejandro Reynoso},
+  title     = {Regime-Aware Greeks Sensitivity Trading: A Governance-First Multi-Agent Architecture for Volatility Exposure Geometry},
+  year      = {2026},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-algo_systems_volatility-v01}
 }
+```
+
+---
 
 ## 84) Agentic Model for FIFA 2026 Simulation
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-fifa_2026_simulation-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-fifa_2026-v01)
 
 ### Abstract
 The FIFA World Cup constitutes a demanding environment for probabilistic reasoning because it combines sparse scoring events, tactical heterogeneity, limited sample sizes, compressed scheduling, psychological pressure, and path-dependent elimination rules. Established forecasting approaches—including rating systems, betting-market aggregation, expected-goals models, Bayesian updating, machine-learning classifiers, and Monte Carlo simulation—provide valuable quantitative discipline. Yet many such approaches reduce prediction to a terminal probability estimate and leave the reasoning process only partially inspectable. This paper advances a complementary proposition: tournament forecasting can be treated as a governed process of multi-agent deliberation under uncertainty.
@@ -2465,28 +2855,33 @@ The paper introduces the Agentic World Cup Laboratory, a modular architecture fo
 The contribution is simultaneously computational, managerial, and pedagogical. Computationally, the framework integrates schedule orchestration, team-state representation, tournament memory, qualification logic, match execution, observability, audit trails, and narrative reporting. Managerially, it formalizes a governance problem common to complex organizations: how to combine expert judgment while preserving dissent, accountability, and traceability. Pedagogically, it offers master’s-level finance and business-school students a rigorous analogy to investment committees, model-risk governance, scenario analysis, and post-decision review. The framework does not claim to eliminate uncertainty. Its purpose is to make uncertainty explicit, structured, auditable, and intellectually productive.
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-fifa_2026_simulation-v01/PAPER.FIFA.2026.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-fifa_2026-v01/PAPER.FIFA.2026.pdf)  
 
 ### How to Cite
 **APA**  
-Reynoso, A. (2026). *Agentic Model for FIFA 2026 Simulation* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-fifa_2026_simulation-v01
+Reynoso, A. (2026). *Agentic Model for FIFA 2026 Simulation* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-fifa_2026-v01
+
+* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-fifa_2026-v01
 
 **BibTeX**
 
-    @article{reynoso_fifa_2026_simulation_2026_v01,
-      author    = {Alejandro Reynoso},
-      title     = {Agentic Model for FIFA 2026 Simulation},
-      year      = {2026},
-      version   = {v01},
-      publisher = {GitHub},
-      url       = {https://github.com/alexdibol/papers/releases/tag/papers-fifa_2026_simulation-v01}
-    }
+```bibtex
+@article{reynoso_fifa_2026_simulation_2026_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Agentic Model for FIFA 2026 Simulation},
+  year      = {2026},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-fifa_2026-v01}
+}
+```
 
+---
 
 ## 85) AI for Science Applied to Algorithmic Trading: An Agent-Governed, Closed-Loop Discovery Architecture
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: [https://github.com/alexdibol/ai_ai4s/releases/tag/papers_ai4s_algorithmic_trading-v01](https://github.com/alexdibol/ai_ai4s/releases/tag/papers_ai4s_algorithmic_trading-v01)
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers_ai4s_algo_trading-v01)
 
 ### Abstract
 
@@ -2501,31 +2896,31 @@ The contribution is methodological. The paper does not claim that synthetic data
 **Keywords:** AI for Science, AI4S, algorithmic trading, alpha discovery, agentic AI, closed-loop discovery, large language models, LLMs, backtesting, stress testing, EvaluationAgent, CycleResult, model governance, synthetic market data, financial machine learning, audit trail, hypothesis generation, transaction costs, research automation, quantitative finance
 
 ### Download
-
-PDF: [https://github.com/alexdibol/ai_ai4s/releases/download/papers_ai4s_algorithmic_trading-v01/AGENT.GOVERNED.CLOSED.LOOP.DISCOVERY.ARCHITECTURE.pdf](https://github.com/alexdibol/ai_ai4s/releases/download/papers_ai4s_algorithmic_trading-v01/AGENT.GOVERNED.CLOSED.LOOP.DISCOVERY.ARCHITECTURE.pdf)
+[PDF](https://github.com/alexdibol/papers/releases/download/papers_ai4s_algo_trading-v01/AGENT.GOVERNED.CLOSED.LOOP.DISCOVERY.ARCHITECTURE.pdf)  
 
 ### How to Cite
+**APA**  
+Reynoso, A. (2026). *AI for Science Applied to Algorithmic Trading: An Agent-Governed, Closed-Loop Discovery Architecture* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers_ai4s_algo_trading-v01
 
-APA  
-Reynoso, A. (2026). *AI for Science Applied to Algorithmic Trading: An Agent-Governed, Closed-Loop Discovery Architecture* (Version v01). GitHub. [https://github.com/alexdibol/ai_ai4s/releases/tag/papers_ai4s_algorithmic_trading-v01](https://github.com/alexdibol/ai_ai4s/releases/tag/papers_ai4s_algorithmic_trading-v01)
+**BibTeX**
 
-BibTeX  
+```bibtex
 @article{reynoso_ai4s_algorithmic_trading_closed_loop_discovery_2026_v01,
-author    = {Alejandro Reynoso},
-title     = {AI for Science Applied to Algorithmic Trading: An Agent-Governed, Closed-Loop Discovery Architecture},
-year      = {2026},
-version   = {v01},
-publisher = {GitHub},
-url       = {https://github.com/alexdibol/ai_ai4s/releases/tag/papers_ai4s_algorithmic_trading-v01}
+  author    = {Alejandro Reynoso},
+  title     = {AI for Science Applied to Algorithmic Trading: An Agent-Governed, Closed-Loop Discovery Architecture},
+  year      = {2026},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers_ai4s_algo_trading-v01}
 }
+```
 
-Source basis: The manuscript describes an AI4S-inspired closed-loop research architecture for algorithmic equity selection in which LLM-generated hypotheses are proposed, encoded, tested, stress-tested, governed by an EvaluationAgent, and preserved in auditable CycleResult records. :contentReference[oaicite:0]{index=0}
-
+---
 
 ## 86) Agentic Quantum Optimization in Finance
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-agentic_quantum_optimization_finance-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers_quantum_agentic_optimization-v01)
 
 ### Abstract
 This paper develops a governance-first methodology for quantum portfolio optimization using an agentic Google Colab workflow. The objective is not to claim near-term quantum advantage, but to present a rigorous and auditable architecture for translating a constrained portfolio-selection problem into a variational quantum optimization experiment. Candidate portfolios are encoded as computational-basis states, and a diagonal cost Hamiltonian assigns each state an energy determined by expected return, covariance risk, and explicit constraint penalties. A parameterized circuit then induces a low-dimensional variational family of probability distributions over the full combinatorial portfolio universe. The Hamiltonian expectation value becomes a differentiable surrogate loss that can be optimized with parameter-shift gradients and classical updates.
@@ -2533,28 +2928,33 @@ This paper develops a governance-first methodology for quantum portfolio optimiz
 The paper emphasizes the distinction between the financial model, the binary encoding, the Hamiltonian representation, the reachable variational manifold, the measurement distribution, and the decoded portfolio decision. It argues that an agentic architecture is particularly valuable in financial settings because it decomposes a complex quantum workflow into separately validated responsibilities: data generation, objective construction, Hamiltonian assembly, circuit design, optimization, sampling, decoding, benchmarking, and explanation. The discussion is aimed at readers with graduate-level finance and computer-science training and connects the portfolio example to broader quantum-finance applications, including amplitude estimation, risk aggregation, derivative pricing, credit analysis, and hybrid quantum-classical learning systems.
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-agentic_quantum_optimization_finance-v01/AGENTIC.OPTIMIZATION.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers_quantum_agentic_optimization-v01/AGENTIC.OPTIMIZATION.pdf)  
 
 ### How to Cite
 **APA**  
-Reynoso, A. (2026). *Agentic Quantum Optimization in Finance* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-agentic_quantum_optimization_finance-v01
+Reynoso, A. (2026). *Agentic Quantum Optimization in Finance* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers_quantum_agentic_optimization-v01
+
+* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers_quantum_agentic_optimization-v01
 
 **BibTeX**
 
-    @article{reynoso_agentic_quantum_optimization_finance_2026_v01,
-      author    = {Alejandro Reynoso},
-      title     = {Agentic Quantum Optimization in Finance},
-      year      = {2026},
-      version   = {v01},
-      publisher = {GitHub},
-      url       = {https://github.com/alexdibol/papers/releases/tag/papers-agentic_quantum_optimization_finance-v01}
-    }
+```bibtex
+@article{reynoso_agentic_quantum_optimization_finance_2026_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Agentic Quantum Optimization in Finance},
+  year      = {2026},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers_quantum_agentic_optimization-v01}
+}
+```
 
+---
 
 ## 87) Pedagogical Shor Algorithmic Circuit
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-pedagogical_shor_algorithmic_circuit-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-shor_circuit_pedagogical-v01)
 
 ### Abstract
 Shor’s algorithm is one of the landmark results in quantum computing: a sufficiently large fault-tolerant quantum computer could factor large integers in polynomial time [1]. This matters in finance because public-key cryptography supports authentication, digital signatures, secure messaging, payment infrastructure, digital-asset custody, and long-lived confidential records.
@@ -2562,29 +2962,33 @@ Shor’s algorithm is one of the landmark results in quantum computing: a suffic
 This tutorial is written for Master of Finance students who already know the basic quantum ideas of superposition and interference. The goal is not to prove Shor’s algorithm in full mathematical detail. Instead, the goal is to make the circuit logic transparent: why factoring becomes period finding, how modular exponentiation is placed inside a reversible circuit, how the inverse quantum Fourier transform amplifies period information, and how classical post-processing converts a measurement into factors.
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-pedagogical_shor_algorithmic_circuit-v01/PEDAGOGICAL.CIRCUIT.SHOR.ALGORITHM.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-shor_circuit_pedagogical-v01/PEDAGOGICAL.CIRCUIT.SHOR.ALGORITHM.pdf)  
 
 ### How to Cite
 **APA**  
-Reynoso, A. (2026). *Pedagogical Shor Algorithmic Circuit* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-pedagogical_shor_algorithmic_circuit-v01
+Reynoso, A. (2026). *Pedagogical Shor Algorithmic Circuit* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-shor_circuit_pedagogical-v01
+
+* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-shor_circuit_pedagogical-v01
 
 **BibTeX**
 
-    @article{reynoso_pedagogical_shor_algorithmic_circuit_2026_v01,
-      author    = {Alejandro Reynoso},
-      title     = {Pedagogical Shor Algorithmic Circuit},
-      year      = {2026},
-      version   = {v01},
-      publisher = {GitHub},
-      url       = {https://github.com/alexdibol/papers/releases/tag/papers-pedagogical_shor_algorithmic_circuit-v01}
-    }
+```bibtex
+@article{reynoso_pedagogical_shor_algorithmic_circuit_2026_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Pedagogical Shor Algorithmic Circuit},
+  year      = {2026},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-shor_circuit_pedagogical-v01}
+}
+```
 
-
+---
 
 ## 88) Quantum Contributions to Finance
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-quantum_contributions_finance-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-quantum_contributions_finance-v01)
 
 ### Abstract
 Quantum computing is often introduced to financial audiences through claims about future speedups, cryptographic disruption, or hardware breakthroughs. This manuscript adopts a different perspective. Its central argument is that the most durable contribution of quantum computing to finance may be representational rather than purely computational. By synthesizing four companion studies developed at the Judge Business School, University of Cambridge, together with one conceptual primer on quantum state-space reasoning, this paper presents quantum computational thinking as a structured learning pathway for financial professionals.
@@ -2592,29 +2996,33 @@ Quantum computing is often introduced to financial audiences through claims abou
 The progression begins with a simple root-finding concept used to introduce quantum states and superposition, moves through portfolio optimization and Hamiltonian representations, examines governance-first Shor workflows as examples of problem transformation, introduces hybrid quantum neural networks for representation learning, and culminates in an agentic DQN-DNN-QNN architecture for financial discovery. Across these studies, the recurring lesson is that difficult financial problems often become easier to analyze when they are reformulated in representations that expose hidden structure. The manuscript is educational rather than experimental: it does not claim quantum advantage, propose new algorithms, or assert near-term production readiness. Instead, it provides a coherent conceptual framework for understanding how quantum and quantum-inspired methods can reshape thinking about optimization, learning, forecasting, governance, and discovery in finance.
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-quantum_contributions_finance-v01/CONTRIBUTIONS.OF.QUANTUM.TO.FINANCE.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-quantum_contributions_finance-v01/CONTRIBUTIONS.OF.QUANTUM.TO.FINANCE.pdf)  
 
 ### How to Cite
 **APA**  
 Reynoso, A. (2026). *Quantum Contributions to Finance* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-quantum_contributions_finance-v01
 
+* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-quantum_contributions_finance-v01
+
 **BibTeX**
 
-    @article{reynoso_quantum_contributions_finance_2026_v01,
-      author    = {Alejandro Reynoso},
-      title     = {Quantum Contributions to Finance},
-      year      = {2026},
-      version   = {v01},
-      publisher = {GitHub},
-      url       = {https://github.com/alexdibol/papers/releases/tag/papers-quantum_contributions_finance-v01}
-    }
+```bibtex
+@article{reynoso_quantum_contributions_finance_2026_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Quantum Contributions to Finance},
+  year      = {2026},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-quantum_contributions_finance-v01}
+}
+```
 
-
+---
 
 ## 89) Hybrid CNN QNN Model for Trading Signal Detection
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-hybrid_cnn_qnn_trading_signal_detection-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-hybrid_cnn_qnn_model-v01)
 
 ### Abstract
 Quantum neural networks are trainable quantum circuits that use parameterized gates, entanglement, interference, and measurement to construct input-output mappings. Their relevance for finance does not rest on a presumption that they dominate classical deep neural networks, but on the possibility that selected nonlinear interaction structures may be represented through a distinct and potentially compact computational geometry. This paper develops a canonical hybrid quantum neural-network architecture for directional financial prediction.
@@ -2624,29 +3032,33 @@ The model receives a matrix containing twenty trading periods and five financial
 The exposition is written for a master’s-level finance audience: readers are assumed to understand empirical modeling, prediction, and model risk, but not quantum mechanics. Particular attention is given to data representation, temporal feature extraction, angle encoding, controlled-NOT gates, quantum expressivity, gradient-based training, parameter-shift differentiation, classical benchmarking, and model governance. The accompanying Google Colab notebook generates 1,000 synthetic observations, trains the hybrid CNN-QNN end to end, evaluates the model chronologically, exports a reproducibility and audit package, and uses a controlled language-model layer only to explain completed results. The experiment is educational, simulated, and not evidence of established quantum advantage.
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-hybrid_cnn_qnn_trading_signal_detection-v01/CNN.QNN.HYBRID.MODEL.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-hybrid_cnn_qnn_model-v01/CNN.QNN.HYBRID.MODEL.pdf)  
 
 ### How to Cite
 **APA**  
-Reynoso, A. (2026). *Hybrid CNN QNN Model for Trading Signal Detection* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-hybrid_cnn_qnn_trading_signal_detection-v01
+Reynoso, A. (2026). *Hybrid CNN QNN Model for Trading Signal Detection* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-hybrid_cnn_qnn_model-v01
+
+* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-hybrid_cnn_qnn_model-v01
 
 **BibTeX**
 
-    @article{reynoso_hybrid_cnn_qnn_trading_signal_detection_2026_v01,
-      author    = {Alejandro Reynoso},
-      title     = {Hybrid CNN QNN Model for Trading Signal Detection},
-      year      = {2026},
-      version   = {v01},
-      publisher = {GitHub},
-      url       = {https://github.com/alexdibol/papers/releases/tag/papers-hybrid_cnn_qnn_trading_signal_detection-v01}
-    }
+```bibtex
+@article{reynoso_hybrid_cnn_qnn_trading_signal_detection_2026_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Hybrid CNN QNN Model for Trading Signal Detection},
+  year      = {2026},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-hybrid_cnn_qnn_model-v01}
+}
+```
 
-
+---
 
 ## 90) Canonical Quantum Model of Portfolio Optimization
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-canonical_quantum_portfolio_optimization-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-canonical_quantum_portfolio-v01)
 
 ### Abstract
 Portfolio optimization is one of the most natural applications of quantum computing in finance because many realistic investment problems are combinatorial, constrained, and difficult to solve at scale. This paper develops a canonical quantum formulation of portfolio optimization using the Quantum Approximate Optimization Algorithm, or QAOA. The exposition is designed for readers with advanced training in finance, economics, or quantitative methods but without a formal background in quantum physics. The central idea is to construct a mapping between a classical portfolio-selection problem and the spectral structure of a quantum Hamiltonian.
@@ -2654,28 +3066,33 @@ Portfolio optimization is one of the most natural applications of quantum comput
 Binary asset-selection variables are represented by qubits, the classical risk-return objective is converted into a quadratic unconstrained binary optimization problem, and the resulting cost function is encoded as a diagonal Hamiltonian. Quantum evolution under this Hamiltonian transforms portfolio costs into phases. A mixer Hamiltonian then allows interference to reshape the probability distribution over candidate portfolios. The paper explains each stage of this construction, including the financial objective, the binary encoding, the Pauli operators, the cost unitary, the mixer, the hybrid classical-quantum optimization loop, measurement, benchmarking, and governance. The paper is aligned with an accompanying fifteen-asset notebook that implements a depth-one statevector QAOA simulation, draws simulated measurement samples, compares the sampled portfolio with exhaustive enumeration, and records an audit package. The paper emphasizes that the current value of the framework is primarily conceptual, experimental, and architectural rather than evidence of established quantum advantage.
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-canonical_quantum_portfolio_optimization-v01/CANONICAL.QUANTUM.OPTIMIZATION.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-canonical_quantum_portfolio-v01/CANONICAL.QUANTUM.OPTIMIZATION.pdf)  
 
 ### How to Cite
 **APA**  
-Reynoso, A. (2026). *Canonical Quantum Model of Portfolio Optimization* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-canonical_quantum_portfolio_optimization-v01
+Reynoso, A. (2026). *Canonical Quantum Model of Portfolio Optimization* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-canonical_quantum_portfolio-v01
+
+* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-canonical_quantum_portfolio-v01
 
 **BibTeX**
 
-    @article{reynoso_canonical_quantum_portfolio_optimization_2026_v01,
-      author    = {Alejandro Reynoso},
-      title     = {Canonical Quantum Model of Portfolio Optimization},
-      year      = {2026},
-      version   = {v01},
-      publisher = {GitHub},
-      url       = {https://github.com/alexdibol/papers/releases/tag/papers-canonical_quantum_portfolio_optimization-v01}
-    }
+```bibtex
+@article{reynoso_canonical_quantum_portfolio_optimization_2026_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Canonical Quantum Model of Portfolio Optimization},
+  year      = {2026},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-canonical_quantum_portfolio-v01}
+}
+```
 
+---
 
 ## 91) Agentic Parallel Classical and Quantum Neural Model for Trading
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-agentic_parallel_classical_quantum_neural_trading-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-agentic_qnn_dqn_dnn_model-v01)
 
 ### Abstract
 Financial forecasting is traditionally framed as a competition among predictive models, where the primary objective is to identify the architecture that produces the most accurate forecasts. While this paradigm has generated significant advances in quantitative finance and machine learning, it often overlooks a critical reality: financial markets are dynamic, regime-dependent systems in which the relative usefulness of forecasting models changes through time. A model that performs well under one market condition may become unreliable under another. Consequently, the more relevant question is not which model is universally superior, but rather which model deserves trust under prevailing conditions.
@@ -2685,28 +3102,33 @@ This paper develops a governance-first forecasting architecture that transforms 
 The accompanying Google Colab notebook generates one thousand synthetic financial observations, implements the complete multi-agent architecture, constructs a dynamic trust-allocation mechanism, exports governance and audit reports, and employs a large language model exclusively as a post-analysis explanatory layer. The architecture emphasizes transparency, reproducibility, explainability, and model-risk management. Rather than seeking a permanent forecasting winner, the framework learns which forecasting model should be trusted under specific market conditions. The paper argues that the future of financial forecasting may depend less on identifying the best model and more on building intelligent systems capable of governing confidence among competing models.
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-agentic_parallel_classical_quantum_neural_trading-v01/DQN.QNN.RL.AGENTIC.MODEL.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-agentic_qnn_dqn_dnn_model-v01/DQN.QNN.RL.AGENTIC.MODEL.pdf)  
 
 ### How to Cite
 **APA**  
-Reynoso, A. (2026). *Agentic Parallel Classical and Quantum Neural Model for Trading* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-agentic_parallel_classical_quantum_neural_trading-v01
+Reynoso, A. (2026). *Agentic Parallel Classical and Quantum Neural Model for Trading* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-agentic_qnn_dqn_dnn_model-v01
+
+* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-agentic_qnn_dqn_dnn_model-v01
 
 **BibTeX**
 
-    @article{reynoso_agentic_parallel_classical_quantum_neural_trading_2026_v01,
-      author    = {Alejandro Reynoso},
-      title     = {Agentic Parallel Classical and Quantum Neural Model for Trading},
-      year      = {2026},
-      version   = {v01},
-      publisher = {GitHub},
-      url       = {https://github.com/alexdibol/papers/releases/tag/papers-agentic_parallel_classical_quantum_neural_trading-v01}
-    }
+```bibtex
+@article{reynoso_agentic_parallel_classical_quantum_neural_trading_2026_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Agentic Parallel Classical and Quantum Neural Model for Trading},
+  year      = {2026},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-agentic_qnn_dqn_dnn_model-v01}
+}
+```
 
+---
 
 ## 92) Pedagogical Inside the Mind of AI
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers_inside_ai_mind-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers_inside_ai_mind-v01)
 
 ### Abstract
 This article provides an intuitive, non-technical explanation of how modern artificial intelligence systems operate, beginning with concepts familiar to students of statistics and econometrics. Rather than presenting neural networks, large language models, and reasoning systems as unrelated breakthroughs, the narrative develops them as successive extensions of classical regression analysis. The discussion starts by showing how deep neural networks can be interpreted as extremely large collections of interconnected nonlinear regressions trained through forward and backward propagation.
@@ -2714,28 +3136,33 @@ This article provides an intuitive, non-technical explanation of how modern arti
 It then explores how neural networks learn meaningful internal representations known as embeddings, how attention mechanisms transform these embeddings into context-aware semantic spaces, and how large language models navigate these spaces to generate coherent text one token at a time. Finally, the article introduces reasoning models and multi-agent architectures, illustrating how modern AI systems have evolved from simple next-word prediction into collaborative systems capable of planning, reasoning, verification, and autonomous problem solving. Throughout the article, mathematical complexity is intentionally minimized in favor of geometric intuition, visual thinking, and conceptual understanding.
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers_inside_ai_mind-v01/INSIDE.AI.MIND.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers_inside_ai_mind-v01/INSIDE.AI.MIND.pdf)  
 
 ### How to Cite
 **APA**  
 Reynoso, A. (2026). *Pedagogical Inside the Mind of AI* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers_inside_ai_mind-v01
 
+* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers_inside_ai_mind-v01
+
 **BibTeX**
 
-    @article{reynoso_pedagogical_inside_the_mind_of_ai_2026_v01,
-      author    = {Alejandro Reynoso},
-      title     = {Pedagogical Inside the Mind of AI},
-      year      = {2026},
-      version   = {v01},
-      publisher = {GitHub},
-      url       = {https://github.com/alexdibol/papers/releases/tag/papers_inside_ai_mind-v01}
-    }
+```bibtex
+@article{reynoso_pedagogical_inside_the_mind_of_ai_2026_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Pedagogical Inside the Mind of AI},
+  year      = {2026},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers_inside_ai_mind-v01}
+}
+```
 
+---
 
 ## 93) Pedagogical Paper on Architectural Governance in AI
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-architectural_governance_ai-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-architectural_governance_ai-v01)
 
 ### Abstract
 Most introductory discussions of artificial intelligence present Large Language Models (LLMs) as autonomous reasoning engines capable of solving increasingly complex tasks. While this perspective is useful for understanding the capabilities of modern foundation models, it can inadvertently create the impression that an LLM alone constitutes an AI system. In practice, real-world AI deployments are engineered architectures in which the language model represents only one component among many. Modern AI systems are built around deterministic software, predefined workflows, policy layers, validation mechanisms, and human oversight, all of which govern the behavior of the model before, during, and after inference.
@@ -2745,31 +3172,33 @@ This paper introduces the concept of **pre-institutional governance**, referring
 Through a five-level progression, the paper illustrates how increasingly sophisticated AI architectures embed progressively stronger forms of governance. The discussion provides a conceptual bridge between understanding the internal operation of machine learning models and understanding the governance-first philosophy required for responsible institutional AI deployment.
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-architectural_governance_ai-v01/PAPER_ARCHITECTURAL.GOVERNANCE.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-architectural_governance_ai-v01/PAPER_ARCHITECTURAL.GOVERNANCE.pdf)  
 
 ### How to Cite
 **APA**  
 Reynoso, A. (2026). *Pedagogical Paper on Architectural Governance in AI* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-architectural_governance_ai-v01
 
+* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-architectural_governance_ai-v01
+
 **BibTeX**
 
-    @article{reynoso_architectural_governance_ai_2026_v01,
-      author    = {Alejandro Reynoso},
-      title     = {Pedagogical Paper on Architectural Governance in AI},
-      year      = {2026},
-      version   = {v01},
-      publisher = {GitHub},
-      url       = {https://github.com/alexdibol/papers/releases/tag/papers-architectural_governance_ai-v01}
-    }
+```bibtex
+@article{reynoso_architectural_governance_ai_2026_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Pedagogical Paper on Architectural Governance in AI},
+  year      = {2026},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-architectural_governance_ai-v01}
+}
+```
 
-
-
-
+---
 
 ## 94) Inside the Mind of Dostoevsky
 
 Author: Alejandro Reynoso  
-Version: v01 · Release: https://github.com/alexdibol/papers/releases/tag/papers-ai_knowledge_literature-v01
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-ai_knowledge_literature-v01)
 
 ### Abstract
 This paper examines what artificial intelligence can reveal about literary knowledge, creativity, and the limits of computational reconstruction. It asks whether a system trained on the characters, relationships, moral conflicts, and recurring ideas in Dostoevsky's earlier novels can account for the later creation of Alyosha Karamazov.
@@ -2781,24 +3210,236 @@ The paper shows that AI can organize complex textual patterns, compare relations
 The complete research resources—including the notebook, structured datasets, graph diagnostics, path audits, model outputs, and methodological notes—are available at: https://github.com/alexdibol/ai_knowledge_research
 
 ### Download
-PDF: https://github.com/alexdibol/papers/releases/download/papers-ai_knowledge_literature-v01/INSIDE.THE.MIND.OF.DOSTOEVSKY.pdf
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-ai_knowledge_literature-v01/INSIDE.THE.MIND.OF.DOSTOEVSKY.pdf)  
 
 ### How to Cite
 **APA**  
 Reynoso, A. (2026). *Inside the Mind of Dostoevsky* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-ai_knowledge_literature-v01
 
+* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-ai_knowledge_literature-v01
+
 **BibTeX**
 
-    @article{reynoso_inside_the_mind_of_dostoevsky_2026_v01,
-      author    = {Alejandro Reynoso},
-      title     = {Inside the Mind of Dostoevsky},
-      year      = {2026},
-      version   = {v01},
-      publisher = {GitHub},
-      url       = {https://github.com/alexdibol/papers/releases/tag/papers-ai_knowledge_literature-v01}
-    }
+```bibtex
+@article{reynoso_inside_the_mind_of_dostoevsky_2026_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Inside the Mind of Dostoevsky},
+  year      = {2026},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-ai_knowledge_literature-v01}
+}
+```
 
+---
 
+## 95) General Relativity in Finance
+
+Author: Alejandro Reynoso  
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-general_relativity_finance-v01)
+
+### Abstract
+No abstract is included in the GitHub release metadata.
+
+### Download
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-general_relativity_finance-v01/CHAPTER.2.RELATIVISTIC.FINANCE.pdf)  
+
+### How to Cite
+**APA**  
+Reynoso, A. (2025). *General Relativity in Finance* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-general_relativity_finance-v01
+
+**BibTeX**
+
+```bibtex
+@article{reynoso_general_relativity_finance_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {General Relativity in Finance},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-general_relativity_finance-v01}
+}
+```
+
+---
+
+## 96) The Relativity of Market Expectations
+
+Author: Alejandro Reynoso  
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-relativity_market_expectations-v01)
+
+### Abstract
+No abstract is included in the GitHub release metadata.
+
+### Download
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-relativity_market_expectations-v01/EINSTEIN_AND_MARKOWITZ.pdf)  
+
+### How to Cite
+**APA**  
+Reynoso, A. (2025). *The Relativity of Market Expectations* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-relativity_market_expectations-v01
+
+**BibTeX**
+
+```bibtex
+@article{reynoso_relativity_market_expectations_2025_v01,
+  author    = {Alejandro Reynoso},
+  title     = {The Relativity of Market Expectations},
+  year      = {2025},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-relativity_market_expectations-v01}
+}
+```
+
+---
+
+## 97) Agentic Approach to Teaching the Shor Algorithm
+
+Author: Alejandro Reynoso  
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-agentic_shor_algorithm-v01)
+
+### Abstract
+This paper presents a governance-first, pedagogical interpretation of Shor’s algorithm through an agentic Google Colab workflow. It separates circuit preparation, modular exponentiation, measurement, Fourier analysis, period recovery and factor extraction into inspectable steps with explicit inputs, outputs and validation. The paper also discusses how this approach can be applied to hybrid quantum–classical workflows in finance.
+
+### Download
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-agentic_shor_algorithm-v01/AGENTIC.SHOR.ALGORITHM.pdf)  
+
+### How to Cite
+**APA**  
+Reynoso, A. (2026). *Agentic Approach to Teaching the Shor Algorithm* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-agentic_shor_algorithm-v01
+
+**BibTeX**
+
+```bibtex
+@article{reynoso_agentic_shor_algorithm_2026_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Agentic Approach to Teaching the Shor Algorithm},
+  year      = {2026},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-agentic_shor_algorithm-v01}
+}
+```
+
+---
+
+## 98) Agentic Defense Against Agentic-Driven Cyberattacks
+
+Author: Alejandro Reynoso  
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-agentic_defense_cyberatacks-v01)
+
+### Abstract
+The paper examines a reported AI-assisted intrusion into Mexican government infrastructure and argues that model refusals alone cannot enforce security. It proposes independent authorization of actions, monitoring across trust boundaries and coordinated defensive agents. Its simulations illustrate how correlated signals can support earlier containment. The incident and its attribution are presented as reported in the paper.
+
+### Download
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-agentic_defense_cyberatacks-v01/paper_agentic_defense_against_ai_assisted_intrusions.pdf)  
+
+### How to Cite
+**APA**  
+Reynoso, A. (2026). *Agentic Defense Against Agentic-Driven Cyberattacks* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-agentic_defense_cyberatacks-v01
+
+**BibTeX**
+
+```bibtex
+@article{reynoso_agentic_defense_cyberatacks_2026_v01,
+  author    = {Alejandro Reynoso},
+  title     = {Agentic Defense Against Agentic-Driven Cyberattacks},
+  year      = {2026},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-agentic_defense_cyberatacks-v01}
+}
+```
+
+---
+
+## 99) From Super Peso to Grown-Up Peso
+
+Author: Alejandro Reynoso  
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-from_super_peso_to_grown_up_peso-v01)
+
+### Abstract
+Using currency data for 2016–2026, the paper separates exchange rates into structural trends and transitory cycles. It compares the persistence of trend-adjusted deviations, examines a carry strategy that responds to the cycle and considers how the peso’s volatility and sensitivity to global risk have changed.
+
+### Download
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-from_super_peso_to_grown_up_peso-v01/paper_the_grown_up_mexican_peso.pdf)  
+
+### How to Cite
+**APA**  
+Reynoso, A. (2026). *From Super Peso to Grown-Up Peso* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-from_super_peso_to_grown_up_peso-v01
+
+**BibTeX**
+
+```bibtex
+@article{reynoso_from_super_peso_to_grown_up_peso_2026_v01,
+  author    = {Alejandro Reynoso},
+  title     = {From Super Peso to Grown-Up Peso},
+  year      = {2026},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-from_super_peso_to_grown_up_peso-v01}
+}
+```
+
+---
+
+## 100) The Peso Problem Revisited
+
+Author: Alejandro Reynoso  
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-the_peso_problem_revisited-v01)
+
+### Abstract
+The paper extends the peso-problem framework to Mexico’s floating exchange rate. Using 2015–2026 data, it examines the gap between forward premiums and realised depreciation, the role of expected discrete depreciations and implications for carry returns and monetary policy.
+
+### Download
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-the_peso_problem_revisited-v01/paper_the_peso_problem_revisited.pdf)  
+
+### How to Cite
+**APA**  
+Reynoso, A. (2026). *The Peso Problem Revisited* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-the_peso_problem_revisited-v01
+
+**BibTeX**
+
+```bibtex
+@article{reynoso_the_peso_problem_revisited_2026_v01,
+  author    = {Alejandro Reynoso},
+  title     = {The Peso Problem Revisited},
+  year      = {2026},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-the_peso_problem_revisited-v01}
+}
+```
+
+---
+
+## 101) What Humanity Wants from AI
+
+Author: Alejandro Reynoso  
+Version: v01 · [Release](https://github.com/alexdibol/papers/releases/tag/papers-what_humanity_wants_from_ai-v01)
+
+### Abstract
+This exploratory synthetic survey used 100 model-generated academic personas to ask what AI should do for humanity. Of 100 queries, 69 returned valid responses. The paper reports themes including health, concern for vulnerable people, explainability and loss of control. The findings illustrate the method and the model’s representation of those personas; they do not establish the views of UNAM academics.
+
+### Download
+[PDF](https://github.com/alexdibol/papers/releases/download/papers-what_humanity_wants_from_ai-v01/paper_what_humanity_wants_from_ai.pdf)  
+
+### How to Cite
+**APA**  
+Reynoso, A. (2026). *What Humanity Wants from AI* (Version v01). GitHub. https://github.com/alexdibol/papers/releases/tag/papers-what_humanity_wants_from_ai-v01
+
+**BibTeX**
+
+```bibtex
+@article{reynoso_what_humanity_wants_from_ai_2026_v01,
+  author    = {Alejandro Reynoso},
+  title     = {What Humanity Wants from AI},
+  year      = {2026},
+  version   = {v01},
+  publisher = {GitHub},
+  url       = {https://github.com/alexdibol/papers/releases/tag/papers-what_humanity_wants_from_ai-v01}
+}
+```
 
 ---
 
